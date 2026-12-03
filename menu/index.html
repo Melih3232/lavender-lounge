@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3A2263">
+<meta name="format-detection" content="telephone=no">
+<title>Lavender Lounge Menü</title>
+<style>
+:root{--tas:#FFFBEF;--tas2:#F4EBD3;--tas-k:#D8CBAE;--cizgi:#EADFC2;--ink:#17120B;--ink2:#5C5443;--cuha:#16543C;--koyu:#2B1A0E;--renk:#6B4423;--once:var(--cuha);--siyah:#15110D;--siyah2:#2B231A;--mor:#3A2263;--mor2:#2C1A4D;--lav:#E6DCF8;--bal:#F3C56B;--bal-acik:#FBE2A6;--bal-koyu:#7A5200;--kirmizi:#C13D35;--m:var(--tas);--m2:var(--tas);--odak:#FFE9A8;--g1:0 1px 2px rgba(0,0,0,.14);--g2:0 2px 0 var(--tas-k);--g3:0 6px 12px -8px rgba(0,0,0,.6);--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--yh:60px;--adet:130px}*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:118px}body{margin:0;background:#11241D;color:var(--tas);font-family:var(--sans);font-size:16px;line-height:1.4;-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;border:0;background:none;padding:0}a{color:inherit;text-decoration:none;touch-action:manipulation}h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}svg{display:block}[hidden]{display:none!important}:focus-visible{outline:3px solid var(--odak);outline-offset:2px}.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.ikon{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}#uyg{max-width:520px;margin:0 auto;background:var(--cuha) radial-gradient(rgba(0,0,0,.13) 1px,transparent 1.3px) 0 0/5px 5px;min-height:100vh;min-height:100dvh;position:relative;padding-bottom:calc(126px + env(safe-area-inset-bottom,0px))}.kart,.ayri>li,.gr-ust .cay-serit,.fikir,#altbar,#sayfa,#rehber,.ara input,#ara-sil,.tk-g .u-fiyat,.imza p,noscript p{--m:var(--ink);--m2:var(--ink2);--odak:var(--ink);color:var(--ink)}#marka{position:relative}#ust{background:var(--mor);color:#fff;padding:16px 16px 12px;position:relative;overflow:hidden}#ust h1{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}#ust h1:focus,.b-bas h2:focus,.s-ust h2:focus{outline:none}#ust p{font-size:14px;color:var(--lav);margin-top:4px}.dallar{position:absolute;right:-12px;top:-24px;width:120px;height:96px;pointer-events:none}.tente{--t:#8672BC;height:22px;background:repeating-linear-gradient(90deg,var(--t) 0 24px,#fff 24px 48px);-webkit-mask:linear-gradient(#000,#000) 0 0/100% 10px no-repeat,radial-gradient(circle at 12px 0,#000 11.5px,transparent 12px) 0 10px/24px 12px repeat-x;mask:linear-gradient(#000,#000) 0 0/100% 10px no-repeat,radial-gradient(circle at 12px 0,#000 11.5px,transparent 12px) 0 10px/24px 12px repeat-x}.imza{position:absolute;z-index:21;right:72px;top:47px;font-size:13px;line-height:20px}#imza-ac{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1.5px var(--lav);--odak:var(--bal)}#imza-ac[aria-expanded=true]{background:rgba(0,0,0,.45);box-shadow:inset 0 0 0 2.5px var(--lav)}#imza-ac::before{content:"";position:absolute;inset:-8px}#imza-ac svg{width:7px;height:20px}.imza p{position:absolute;top:6px;right:36px;width:max-content;max-width:calc(100vw - 116px);padding:4px 10px;border-radius:8px;background:#fff;box-shadow:0 4px 12px rgba(0,0,0,.35)}.imza a{display:inline-block;margin:-17px 0 -7px;padding:17px 0 7px;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}#hizli{padding:8px 12px 16px}.hz-bas{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:0 4px 8px}.hz-bas h2{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.2}.hz-bas p{font-size:13px;text-align:right}.okey-gir{margin-top:12px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;min-height:64px;padding:8px 16px 8px 12px;border-radius:16px;color:#fff;--odak:var(--bal);background:#6B4423 repeating-linear-gradient(91deg,transparent 0 9px,rgba(0,0,0,.09) 9px 10px,transparent 10px 23px,rgba(0,0,0,.06) 23px 25px);box-shadow:inset 0 0 0 1.5px #E2C79A}.okey-gir:focus-visible{outline-offset:-5px}.okey-gir b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.1}.okey-gir span{display:block;font-size:13px;color:var(--cizgi);margin-top:2px}.okey-gir i{font-style:normal;font-size:22px;color:var(--bal)}.kisayol{margin-top:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.kisayol a{min-height:56px;border-radius:12px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;padding:4px 8px;text-align:center;line-height:1.2}.cip,.kisayol a,.r-izgara button,.arti,.eksi,.cay-serit button,.s-kapat,.s-dugme button,.tum-don,.yorum a,#menu-ac{background:var(--tas);color:var(--renk);box-shadow:inset 0 0 0 1.5px var(--renk),var(--g2)}.tas{flex:none;width:44px;height:48px;border-radius:8px;background:var(--tas);box-shadow:0 3px 0 var(--tas-k);display:grid;place-items:center;margin-bottom:3px;color:var(--koyu)}.tas.k{color:var(--kirmizi)}.tas.m{color:#2C5AA6}.tas.y{color:#9A6600}#yapiskan{position:sticky;top:0;z-index:20;height:60px;display:flex;align-items:center;padding-left:12px;background:var(--mor2);box-shadow:inset 0 -1.5px #E2C79A,var(--g3)}#serit{flex:1;min-width:0;display:flex;gap:8px;overflow-x:auto;padding:8px 12px 8px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--sf,0px),#000 calc(100% - var(--ef,0px)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--sf,0px),#000 calc(100% - var(--ef,0px)),transparent)}#serit::-webkit-scrollbar,.f-ray::-webkit-scrollbar{display:none}.cip{flex:none;height:44px;min-width:44px;padding:0 9px;border-radius:24px;font-weight:600;font-size:14px;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}.cip.aktif,.r-izgara .simdi,.cay-serit .ana,.fikir button,.s-dugme .ana,.r-ust button{background:var(--renk);color:#fff}.cip.aktif{box-shadow:inset 0 0 0 1.5px var(--tas)}.cip.geri{background:var(--koyu);box-shadow:inset 0 0 0 1.5px #E2C79A;color:#fff;padding:0 12px}.cip.basa,.cip.ara-ac{width:44px;padding:0;margin-right:8px;background:var(--tas2)}.cip.basa .ikon{width:22px;height:22px}.ara,#ara-kapat{display:none}.ara-acik .ara{flex:1;min-width:0;position:relative;display:flex;align-items:center;margin-right:8px}.ara-acik #ara-kapat{display:inline-flex;margin-right:12px}.ara-acik #ara-ac,.ara-acik #serit{display:none}.ara .ikon{position:absolute;left:12px;color:var(--renk);pointer-events:none}.ara input{width:100%;height:44px;border-radius:12px;border:1.5px solid var(--renk);background:var(--tas);padding:0 44px 0 42px;font:inherit;font-size:16px;-webkit-appearance:none;appearance:none}.ara input::placeholder{color:var(--ink2);opacity:1}.ara input::-webkit-search-cancel-button{display:none}#ara{--odak:#FFE9A8}.ara input:focus-visible{outline-offset:1px}#ara-sil{position:absolute;right:0;width:44px;height:44px;font-size:18px;color:var(--renk);border-radius:12px}#fikirler{padding:16px 0 0}#fikirler h2{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.15;padding:0 16px}#fikirler>p{font-size:13px;padding:4px 16px 12px}.f-ray{display:flex;gap:12px;overflow-x:auto;padding:0 12px 8px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding:0 12px}.fikir{flex:none;width:248px;scroll-snap-align:start;background:var(--tas);border:1.5px dashed var(--renk);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}.fikir h3{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.2}.fikir li{font-size:16px;line-height:1.5}.fikir li+li::before{content:"+ ";font-weight:700;color:var(--renk)}.fikir button{margin-top:auto;min-height:48px;border-radius:12px;font-weight:700;font-size:14px;padding:0 12px}.bolum,.grup{padding:24px 12px 0;scroll-margin-top:var(--yh)}.bolum{background:linear-gradient(var(--once),transparent 24px) var(--zb)}.b-bas{display:flex;align-items:center;gap:12px;min-height:48px;margin:0 -12px;padding:6px 16px;position:sticky;top:var(--yh);z-index:5;background:var(--renk);box-shadow:var(--g3)}.b-bas .rozet{width:36px;height:36px;border-radius:12px;background:var(--tas);color:var(--renk);box-shadow:var(--g2);display:grid;place-items:center;flex:none}.b-bas h2{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.15;flex:1}.b-bas>span:last-child{font-size:13px;white-space:nowrap}.g-bas{font-size:14px;font-weight:700;padding:12px 4px 8px;display:flex;align-items:center;gap:12px}.g-bas::after{content:"";flex:1;height:1px;background:rgba(255,248,227,.35)}.kart{background:var(--tas);border-radius:16px;box-shadow:var(--g1);overflow:hidden}.urun{position:relative}.sat,.on{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;column-gap:8px;padding:5px 6px 5px 14px;min-height:58px;border-top:1px solid var(--cizgi)}.sat:first-child,.on:first-child{border-top:0}.u-isim{display:block;font-weight:600;font-size:16px;line-height:1.25;overflow-wrap:anywhere}.u-ac{display:block;font-size:13px;line-height:1.35;color:var(--m2);margin-top:2px}.sat>.u-ac{grid-column:1/-1;margin:0 8px 4px 0}.acikli>.arti{margin-left:calc(var(--adet) - 48px)}.acikli .adet,.yer .adet,.olc .sat .adet,#s-liste .adet,.oneri .adet{min-width:var(--adet);justify-content:flex-end}.u-rozet{display:inline-block;font-size:13px;line-height:1.2;font-weight:700;color:var(--bal-koyu);background:var(--bal-acik);border-radius:8px;padding:2px 6px;margin-top:3px}.u-fiyat{font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--renk)}.adet{display:flex;align-items:center;gap:4px}.arti,.eksi{height:48px;border-radius:12px;font-size:22px;line-height:1;display:grid;place-items:center;font-weight:500;padding:0 0 2px}.arti{width:48px}.eksi{width:44px}.arti,.eksi{flex:none}.arti:active,.cay-serit button:active{filter:brightness(.9)}.eksi,.say{display:none!important}.say{min-width:30px;height:34px;padding:0 4px;border-radius:8px;background:var(--tas);box-shadow:0 3px 0 var(--tas-k);margin-bottom:3px;place-items:center;font-weight:800;font-size:18px;color:var(--kirmizi);font-variant-numeric:tabular-nums}.urun.var .eksi,.urun.var .say{display:grid!important}.urun.var .arti{box-shadow:inset 0 0 0 2.5px var(--renk),var(--g2)}.sat.var{background:var(--tas2)}.sat.var::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:4px;border-radius:0 8px 8px 0;background:var(--renk)}.sat.resimli{grid-template-columns:56px minmax(0,1fr) auto auto}.sat.resimli>img{width:56px;height:56px;border-radius:12px;object-fit:cover;display:block}.sat.buyuk{grid-template-columns:auto minmax(0,1fr) 44px 48px;min-height:64px;padding-left:10px;cursor:pointer}.buyuk:active{background:var(--tas2)}.buyuk .u-isim{display:inline;font-size:18px;margin-right:8px}.buyuk>.eksi{display:grid!important;visibility:hidden}.buyuk.var>.eksi{visibility:visible}.buyuk>.say{position:absolute;top:-6px;right:-4px;min-width:28px;height:30px;font-size:16px;pointer-events:none}.sik>.sat{min-height:54px;padding-top:1px;padding-bottom:1px}.okey .gr-ust{padding-top:8px}.okey .sik>.sat{min-height:50px;padding-top:0;padding-bottom:0}.okey .sik .tas{height:44px}.okey .gr-ust .cay-serit{min-height:56px;margin-top:10px;padding-top:4px;padding-bottom:4px}.okey .grup{padding-top:4px}.okey .g-bas{padding:4px}.ayri.ikili{grid-template-columns:1fr 1fr;margin-top:8px}.sat.yarim{grid-template-columns:minmax(0,1fr) 44px 48px;grid-template-areas:"ad ad ad" "g eksi arti";min-height:0;padding:5px 6px 3px}.yarim .u-ad{grid-area:ad;white-space:nowrap;overflow:hidden;padding-left:4px}.yarim .u-isim{font-size:16px}.yarim>.tas{grid-area:g}.yarim>.eksi{grid-area:eksi}.yarim>.arti{grid-area:arti}.buyuk .u-g{width:44px;height:48px;border-radius:8px;background:var(--siyah2);display:grid;place-items:center;overflow:hidden}.buyuk .u-g svg{width:44px}.ayri{display:grid;gap:8px}.ayri>li{background:var(--tas);border-radius:12px;border-top:0;box-shadow:var(--g1)}.ayri>li :focus-visible,.cay-serit :focus-visible{box-shadow:0 0 0 7px #FFE9A8}.cay-serit{display:flex;align-items:center;gap:8px;padding:6px 6px 6px 14px;min-height:60px}.cay-serit>span{flex:1;font-size:14px;font-weight:600;color:var(--ink2);line-height:1.2}.cay-serit button{min-width:64px;height:48px;border-radius:12px;font-weight:700;font-size:16px;padding:0 8px}.cay-serit .ana{box-shadow:var(--g2)}.gr-ust .cay-serit{background:var(--tas);border-radius:12px;margin-top:12px;box-shadow:var(--g1)}.tv{margin-top:32px;padding:0 0 24px;background:var(--siyah);color:#fff;box-shadow:0 -32px var(--once)}.tv .tente{--t:#E3B55C}.tv .b-bas{margin:0;padding:8px 16px;background:var(--siyah)}.tv .b-bas h2{font-size:28px;color:var(--bal)}.tk-izgara{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:0 12px}.tk{display:flex;flex-direction:column;min-width:0;background:var(--siyah2);border-radius:16px;overflow:hidden}.tk.var{box-shadow:0 0 0 2px var(--bal)}.tk-g{position:relative;aspect-ratio:3/2;display:grid;place-items:center;background:#3A2E22 radial-gradient(circle at 50% 60%,#5C4B38 0,#3A2E22 55%,var(--siyah2) 100%)}.tk-g svg{width:78%}.tk-g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.tk-g .u-fiyat{position:absolute;left:8px;bottom:8px;background:var(--tas);color:var(--ink);border-radius:8px;padding:2px 8px;box-shadow:var(--g2)}.tk .u-ad{padding:10px 12px 4px}.tk .u-isim{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.2}.tk .adet{margin-top:auto;justify-content:flex-end;padding:0 8px 8px}.tk>.arti{margin:auto 8px 8px auto}.tk .arti,.oneri .arti,.tk.var .arti,.oneri .var .arti{background:var(--bal);color:var(--siyah);box-shadow:none}.tk .eksi,.oneri .eksi{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px var(--tas-k)}.tk.genis{grid-column:1/-1;display:grid;grid-template-columns:46% 1fr;grid-template-rows:1fr auto}.tk.genis .tk-g{grid-row:1/3;aspect-ratio:auto;min-height:132px}.tk.genis .u-isim{font-size:22px}.c-not{font-size:13px;line-height:1.35;color:var(--m2);padding:8px 4px 0}.tv .c-not{padding:0 16px 12px}.oneri .c-not{padding:4px 14px 10px}.oneri{margin:16px 12px 0;background:var(--siyah);color:#fff;border-radius:16px;overflow:hidden;--m2:var(--cizgi);--odak:#FFE9A8}.oneri .o-bas{font-family:var(--serif);font-size:18px;line-height:1.2;color:var(--bal);padding:12px 14px 4px}.on{grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:"g ad adet" "g fiyat adet";padding:6px 6px 6px 10px;min-height:64px;border-top-color:rgba(255,251,239,.14);column-gap:10px}.oneri .u-g{grid-area:g;width:48px;height:48px;border-radius:12px;background:rgba(255,251,239,.1);display:grid;place-items:center;overflow:hidden;object-fit:cover}.oneri .u-g svg{width:46px}.oneri .u-ad{grid-area:ad;align-self:end}.oneri .u-fiyat{grid-area:fiyat;align-self:start;color:var(--bal);font-size:14px}.oneri .adet{grid-area:adet}#tum>.oneri{min-height:273px;background:linear-gradient(rgba(0,0,0,.32),rgba(0,0,0,.32)) var(--once);box-shadow:inset 0 0 0 1px rgba(255,251,239,.28),0 0 0 8px var(--once);border-image:linear-gradient(var(--once),var(--once)) 1/16px 12px 0/16px 12px 0}#tum>.oneri .o-bas,#tum>.oneri .u-fiyat{color:var(--tas)}.gr-ust{padding:16px 12px 0}.gr-ust h2{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;padding:0 4px}.gr-ust p{font-size:14px;margin-top:4px;padding:0 4px}.grup{padding-top:8px}.bos{padding:32px 24px;text-align:center;color:var(--m2)}.bos b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;color:var(--m);margin-bottom:8px}.tum-don{display:block;margin:24px auto 0;height:48px;padding:0 24px;border-radius:24px;font-weight:700}.alt{padding:32px 24px 8px;text-align:center;font-size:13px}.alt svg{width:32px;height:44px;margin:0 auto 8px}#altbar{position:fixed;z-index:30;left:0;right:0;bottom:0;margin:0 auto;max-width:520px;display:flex;gap:8px;padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px))}#altbar,#bilgi{background:var(--tas);box-shadow:0 -6px 12px -8px rgba(0,0,0,.6)}#bilgi{position:absolute;left:0;right:0;bottom:100%;height:48px;padding:4px 12px 0;display:flex}#bilgi.sus{background:none;box-shadow:none}#durt,#uyari{flex:1;min-width:0;height:44px;display:flex;align-items:center;gap:8px;padding-left:12px;background:var(--bal-acik);border-radius:12px;font-size:13px;font-weight:600;line-height:1.2}#uyari span,#durt .d-metin{flex:1;min-width:0;max-height:44px;overflow:hidden}#uyari button,#durt .d-kapat{flex:none;width:44px;height:44px;font-size:18px;color:var(--bal-koyu);border-radius:12px}#durt button.d-metin{height:44px;text-align:left;display:flex;flex-direction:column;justify-content:center;border-radius:8px}#durt .d-metin small{font-size:13px;font-weight:700;color:var(--bal-koyu)}#durt .d-metin b{font-size:16px}#durt .d-metin small,#durt .d-metin b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#durt .d-metin b span{margin-left:6px;font-variant-numeric:tabular-nums}#durt .d-ekle{flex:none;min-width:48px;height:44px;padding:0 12px;border-radius:12px;background:var(--koyu);color:#fff;font-weight:700;font-size:14px;white-space:nowrap;--odak:#FFE9A8}#durt .d-ekle.art{font-size:22px;font-weight:500;padding:0 0 2px}#durt button:disabled,.s-dugme button:disabled{opacity:.45}#bilgi button:focus-visible{outline-offset:-4px}#menu-ac{flex:none;width:72px;height:52px;border-radius:16px;background:var(--tas2);font-weight:700;font-size:13px;line-height:1.2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}#menu-ac:focus-visible{outline-offset:-5px}#cubuk{--odak:var(--bal);flex:1;min-width:0;height:52px;border-radius:16px;background:var(--koyu);color:#fff;display:flex;align-items:center;gap:8px;padding:0 12px 0 6px;text-align:left}#cubuk.bosta{--odak:var(--ink);background:var(--tas2);color:var(--renk);box-shadow:inset 0 0 0 1.5px var(--renk)}#cubuk.bosta .c-yazi span{color:var(--ink2)}#cubuk:focus-visible{outline-offset:-6px}#cubuk .tas{width:40px;height:40px;font-weight:800;font-size:22px;color:var(--kirmizi);font-variant-numeric:tabular-nums}#cubuk .c-yazi{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.2;white-space:nowrap;overflow:hidden}#cubuk .c-yazi b{font-size:16px}#cubuk .c-yazi span{font-size:13px;color:var(--cizgi)}#cubuk .c-tutar{font-weight:800;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}#cubuk.zipla{animation:zipla .28s}@keyframes zipla{40%{transform:scale(1.035)}}#perde{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.62)}#sayfa,#rehber{position:fixed;z-index:41;left:50%;transform:translateX(-50%);bottom:0;width:min(100%,520px);max-height:92vh;max-height:92dvh;background:#F6EEDA;border-radius:24px 24px 0 0;display:flex;flex-direction:column;box-shadow:0 -10px 40px rgba(0,0,0,.3);animation:cik .24s cubic-bezier(.2,.8,.2,1)}@keyframes cik{from{transform:translate(-50%,40px);opacity:.4}}.s-ust{display:flex;align-items:flex-start;gap:8px;padding:16px 12px 8px 16px}.s-ust div{flex:1}.s-ust h2{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1}.s-ust p{font-size:14px;color:var(--ink2);margin-top:4px}.s-kapat{width:48px;height:48px;border-radius:12px;font-size:18px;flex:none}.s-govde{overflow-y:auto;padding:0 12px 12px;flex:1;min-height:0;overscroll-behavior:contain}#s-liste .u-fiyat{min-width:72px;text-align:right}#s-liste .u-fiyat small{display:block;font-size:13px;font-weight:500;color:var(--ink2)}.sifir .u-isim{text-decoration:line-through;color:var(--ink2)}.s-govde .oneri{margin:16px 0 0}.s-alt{background:var(--tas);border-top:1px solid var(--cizgi);padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px))}.s-toplam{display:flex;align-items:baseline;justify-content:space-between;padding:0 4px 8px}.s-toplam span{font-size:14px;color:var(--ink2)}.s-toplam b{font-size:28px;font-variant-numeric:tabular-nums;font-weight:800}.s-dugme{display:flex;gap:8px}.s-dugme button{height:52px;border-radius:16px;font-weight:700;font-size:16px;padding:0 14px}.s-dugme .ana{flex:1;box-shadow:var(--g2)}.s-dugme .tehlike.emin{background:#B3261E;box-shadow:none;color:#fff}.g-adet{display:none}.r-govde{overflow-y:auto;min-height:0;padding:4px 12px calc(16px + env(safe-area-inset-bottom,0px))}.r-ust{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.r-ust button{min-height:52px;border-radius:12px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:8px}.r-ust button+button{background:var(--koyu)}.r-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.r-izgara button{width:100%;height:100%;min-height:60px;border-radius:12px;padding:4px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.2;text-align:center;box-shadow:inset 0 5px var(--renk),inset 0 0 0 1.5px var(--renk),var(--g2)}.r-izgara b{font-size:14px}.r-izgara span{font-size:13px;color:var(--ink2)}.r-izgara .simdi span{color:#fff}.yorum{margin-top:16px}.yorum a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:8px 16px;border-radius:12px;font-weight:700;font-size:14px;text-align:center}.alt .yorum{margin:0 0 24px}#sayfa.goster{max-height:none;height:100%!important;border-radius:0;background:var(--tas)}#sayfa.goster .s-ust p,#sayfa.goster .oneri,#sayfa.goster .adet,#sayfa.goster .tehlike,#sayfa.goster .sifir{display:none}#sayfa.goster .kart{background:none;box-shadow:none;border-radius:0}#sayfa.goster .urun{grid-template-columns:auto minmax(0,1fr) auto;padding:12px 4px;border-top:1.5px dashed #8A7B58;background:none;column-gap:12px}#sayfa.goster .urun::before{display:none}#sayfa.goster .g-adet{display:grid;min-width:44px;height:48px;padding:0 6px;border-radius:8px;background:#fff;box-shadow:0 3px 0 var(--tas-k);place-items:center;font-weight:800;font-size:22px;color:var(--kirmizi);font-variant-numeric:tabular-nums}#sayfa.goster .u-isim{font-size:22px}#sayfa.goster .u-fiyat{font-size:18px;color:var(--ink)}#sayfa.goster .u-fiyat small{display:none}#sayfa.goster .s-alt{border-top:2px solid var(--ink)}noscript p{margin:12px;padding:12px;border-radius:12px;background:var(--bal-acik);font-size:14px}@media (max-height:779px){#marka .tente{display:none}#hizli .sat.buyuk,#hizli .cay-serit,.okey-gir{min-height:56px;padding-top:2px;padding-bottom:2px}.okey-gir,.kisayol{margin-top:8px}.okey .sik>.sat{min-height:48px}.okey-gir .tas{height:44px}}@media (max-height:700px){#ust{padding:6px 16px}#ust p,.tente{display:none}.imza{right:44px;top:8.5px}.imza p{top:35px;right:0;max-width:calc(100vw - 60px)}.ia #ust{padding-bottom:40px}.dallar use:first-child{display:none}.hz-bas{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#hizli .sat.buyuk,#hizli .cay-serit,.okey-gir{min-height:52px;padding-top:2px;padding-bottom:2px}#hizli .tas,.okey-gir .tas{height:44px}.okey-gir,.kisayol{margin-top:8px}.kisayol a{min-height:48px}#altbar{padding-top:4px;padding-bottom:calc(4px + env(safe-area-inset-bottom,0px))}#menu-ac,#cubuk{height:48px}}@media (max-height:700px) and (max-width:339px){.imza{right:34px}.dallar use:nth-child(2){display:none}}@media (max-width:379px){.okey .sik .u-isim{font-size:16px}}@media (max-width:359px){.yarim>.tas{display:none}}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}#b-cay,[href="#b-cay"],[data-r=b-cay]{--renk:#9E3D45;--zb:#7B262F}#b-cay~*{--once:#7B262F}#b-sogukicecek,[href="#b-sogukicecek"],[data-r=b-sogukicecek]{--renk:#0F699A;--zb:#004573}#b-sogukicecek~*{--once:#004573}#b-kahve,[href="#b-kahve"],[data-r=b-kahve]{--renk:#6F5349;--zb:#4F3B33}#b-kahve~*{--once:#4F3B33}#b-tatli,[href="#b-tatli"],[data-r=b-tatli]{--renk:#15110D;--zb:#15110D}#b-tatli~*{--once:#15110D}#b-tavuk,[href="#b-tavuk"],[data-r=b-tavuk]{--renk:#9A5406;--zb:#783F00}#b-tavuk~*{--once:#783F00}#b-et,[href="#b-et"],[data-r=b-et]{--renk:#852A1E;--zb:#4C0900}#b-et~*{--once:#4C0900}#b-tost,[href="#b-tost"],[data-r=b-tost]{--renk:#694A25;--zb:#362203}#b-tost~*{--once:#362203}#b-burger,[href="#b-burger"],[data-r=b-burger]{--renk:#A64320;--zb:#7B3118}#b-burger~*{--once:#7B3118}#b-makarna,[href="#b-makarna"],[data-r=b-makarna]{--renk:#5A5D2F;--zb:#2F3111}#b-makarna~*{--once:#2F3111}#b-atistir,[href="#b-atistir"],[data-r=b-atistir]{--renk:#7D380F;--zb:#542201}#b-atistir~*{--once:#542201}#b-sogukkahve,[href="#b-sogukkahve"],[data-r=b-sogukkahve]{--renk:#36436D;--zb:#1D2846}#b-sogukkahve~*{--once:#1D2846}#b-taze,[href="#b-taze"],[data-r=b-taze]{--renk:#1E5E4A;--zb:#003224}#b-taze~*{--once:#003224}#b-kahvalti,[href="#b-kahvalti"],[data-r=b-kahvalti]{--renk:#7E612D;--zb:#5B4520}#b-kahvalti~*{--once:#5B4520}#b-ozel,[href="#b-ozel"],[data-r=b-ozel]{--renk:#53332C;--zb:#2F1814}#b-ozel~*{--once:#2F1814}#b-milkshake,[href="#b-milkshake"],[data-r=b-milkshake]{--renk:#415D72;--zb:#223746}#b-milkshake~*{--once:#223746}#b-salata,[href="#b-salata"],[data-r=b-salata]{--renk:#3C6234;--zb:#223E1C}#b-salata~*{--once:#223E1C}#b-kokteyl,[href="#b-kokteyl"],[data-r=b-kokteyl]{--renk:#22616A;--zb:#003339}#b-kokteyl~*{--once:#003339}#b-ekstra,[href="#b-ekstra"],[data-r=b-ekstra]{--renk:#4B463C;--zb:#312E27}#b-ekstra~*{--once:#312E27}.alt{background:linear-gradient(#312E27,transparent 32px)}
+</style>
+<noscript><style>button{opacity:.4}#tum>.oneri{display:none}</style></noscript>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-cay" viewBox="0 0 24 24"><path d="M8 3h8c0 3-1.7 4.3-1.7 6.4S16 12.8 16 15a4 4 0 0 1-8 0c0-2.2 1.7-3.5 1.7-5.6S8 6 8 3z"/><path d="M5 21.5h14"/><path d="M9.4 13.5h5.2"/></symbol>
+<symbol id="i-kahve" viewBox="0 0 24 24"><path d="M4 9.5h12v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9.5z"/><path d="M16 11h1.8a2.4 2.4 0 0 1 0 4.8H15.7"/><path d="M8 3.2v2.8M12 3.2v2.8"/><path d="M3 21.5h14"/></symbol>
+<symbol id="i-cekirdek" viewBox="0 0 24 24"><path d="M12 3c3.6 0 6 3.9 6 9s-2.4 9-6 9-6-3.9-6-9 2.4-9 6-9z"/><path d="M12.5 3.2c-2.5 3.8 2 5.8 0 9s-1.5 6-.5 8.6"/></symbol>
+<symbol id="i-buz" viewBox="0 0 24 24"><path d="M6.5 7h11l-1.2 13.1a1 1 0 0 1-1 .9H8.7a1 1 0 0 1-1-.9L6.5 7z"/><path d="M12.5 7l1.9-5"/><path d="M7.1 12.5h9.8"/></symbol>
+<symbol id="i-tatli" viewBox="0 0 24 24"><path d="M3.5 17.5L19 8.5v9H3.5z"/><path d="M3.5 17.5v3.3H19v-3.3"/><path d="M19 8.5c.3-2-1.2-3.6-3-3.6"/><circle cx="15.3" cy="4.3" r="1.3"/><path d="M8.7 14.5l10.3-1"/></symbol>
+<symbol id="i-kase" viewBox="0 0 24 24"><path d="M3 11.5h18a9 9 0 0 1-18 0z"/><path d="M8.5 8.5c0-2 1.8-2 1.8-4M13.5 8.5c0-2 1.8-2 1.8-4"/></symbol>
+<symbol id="i-catal" viewBox="0 0 24 24"><path d="M6 3v5.5a2.5 2.5 0 0 0 5 0V3M8.5 3v18"/><path d="M17.5 21V3c-2.3 1.8-3 5-2.6 8.5h2.6"/></symbol>
+<symbol id="i-tavuk" viewBox="0 0 24 24"><path d="M13.2 4.2a5.7 5.7 0 0 1 6.6 6.6c-.6 3.2-3.6 5.3-6.9 4.4l-1.7-.5-3.1 3.1"/><path d="M11.2 14.7l-1.9-1.9-.5-1.7c-.9-3.3 1.2-6.3 4.4-6.9"/><path d="M8.1 17.8a2 2 0 1 1-2.8 1.4 2 2 0 1 1 1.4-2.8l1.4 1.4z"/></symbol>
+<symbol id="i-et" viewBox="0 0 24 24"><path d="M4.5 10.5C4.5 6.5 8.3 4 12.5 4S20 6.7 20 10s-2.2 4-4.2 5-3 5-6.8 5-4.5-5.5-4.5-9.5z"/><circle cx="13" cy="9.8" r="1.9"/></symbol>
+<symbol id="i-burger" viewBox="0 0 24 24"><path d="M4 11c0-4 3.5-6.2 8-6.2S20 7 20 11H4z"/><path d="M3 14.6h18"/><path d="M5 18.2h14v.8a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-.8z"/></symbol>
+<symbol id="i-cips" viewBox="0 0 24 24"><path d="M6.5 10.5l1.2 10.5h8.6l1.2-10.5h-11z"/><path d="M9 10.5V4.5M12 10.5V3M15 10.5V5.5"/></symbol>
+<symbol id="i-tost" viewBox="0 0 24 24"><path d="M6 9.8A3.4 3.4 0 0 1 7.4 3.5h9.2A3.4 3.4 0 0 1 18 9.8V20.5H6V9.8z"/><path d="M9.5 13.5l5 3.5M14.5 13.5l-5 3.5"/></symbol>
+<symbol id="i-yaprak" viewBox="0 0 24 24"><path d="M5 19C5 10.5 10.5 5 19 5c0 8.5-5.5 14-14 14z"/><path d="M5 19l8.5-8.5"/></symbol>
+<symbol id="i-yumurta" viewBox="0 0 24 24"><circle cx="10" cy="13.5" r="7"/><circle cx="10" cy="13.5" r="2.6"/><path d="M15.2 8.5L21 2.8"/></symbol>
+<symbol id="i-sise" viewBox="0 0 24 24"><path d="M10 2.5h4v3.7l2 3V20a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9.2l2-3V2.5z"/><path d="M8 13h8M8 17h8"/></symbol>
+<symbol id="i-bardak" viewBox="0 0 24 24"><path d="M6.5 5h11l-1.3 15.1a1 1 0 0 1-1 .9H8.8a1 1 0 0 1-1-.9L6.5 5z"/><path d="M7 10.5h10"/><path d="M13.5 5l1.5-3.5"/></symbol>
+<symbol id="i-meyve" viewBox="0 0 24 24"><circle cx="12" cy="13.5" r="7.3"/><path d="M12 6.2c0-2 1-3.2 3-3.4"/><path d="M12 9.5v8M8.5 11.5l7 4M15.5 11.5l-7 4"/></symbol>
+<symbol id="i-shake" viewBox="0 0 24 24"><path d="M7 10h10l-1.4 11H8.4L7 10z"/><path d="M6.2 10a5.8 4.3 0 0 1 11.6 0"/><path d="M13 5.8l1.8-3.6"/></symbol>
+<symbol id="i-kokteyl" viewBox="0 0 24 24"><path d="M4 4.5h16l-8 8.8-8-8.8z"/><path d="M12 13.3v7.2M8 20.5h8"/><path d="M15.5 4.5l2.3-2.3"/></symbol>
+<symbol id="i-arti" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-tas" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2.5"/><path d="M9.7 7h4.8l-3 6.2"/><circle cx="12" cy="17.3" r="1.3"/></symbol>
+<symbol id="i-ara" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.2"/><path d="M20 20l-4.5-4.5"/></symbol>
+<symbol id="i-yukari" viewBox="0 0 24 24"><path d="M12 20V5M5.5 11.5L12 5l6.5 6.5"/></symbol>
+<symbol id="i-izgara" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></symbol>
+<symbol id="dal" viewBox="0 0 30 120"><path d="M15 120C15 90 17 60 15 14" fill="none" stroke="#7FA083" stroke-width="1.6" stroke-linecap="round"/><g fill="#A991DC"><ellipse cx="15" cy="8" rx="3.2" ry="6"/><ellipse cx="9.5" cy="20" rx="3.2" ry="5.6" transform="rotate(-24 9.5 20)"/><ellipse cx="20.5" cy="20" rx="3.2" ry="5.6" transform="rotate(24 20.5 20)"/><ellipse cx="9" cy="46" rx="3.2" ry="5.6" transform="rotate(-26 9 46)"/><ellipse cx="21.5" cy="46" rx="3.2" ry="5.6" transform="rotate(26 21.5 46)"/></g><g fill="#C9B8EA"><ellipse cx="9" cy="33" rx="3.3" ry="5.8" transform="rotate(-26 9 33)"/><ellipse cx="21.5" cy="33" rx="3.3" ry="5.8" transform="rotate(26 21.5 33)"/><ellipse cx="15.5" cy="27" rx="2.8" ry="5"/><ellipse cx="9.5" cy="59" rx="3" ry="5.2" transform="rotate(-28 9.5 59)"/><ellipse cx="21.5" cy="59" rx="3" ry="5.2" transform="rotate(28 21.5 59)"/></g></symbol>
+<symbol id="c-sanseb" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><rect x="8" y="72" width="104" height="6" rx="3" fill="#fff"/><path d="M16 50 104 42v30H16z" fill="#F7E1A0"/><path d="M16 66 104 64v8H16z" fill="#E9C877"/><path d="M16 50 84 24l20 18z" fill="#6B3A1E"/><path d="M30 46 82 28l12 11z" fill="#8A4E26" opacity=".8"/><path d="M16 50 104 42v5L16 55z" fill="#B5722A"/></symbol>
+<symbol id="c-tiramisu" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><rect x="8" y="74" width="104" height="6" rx="3" fill="#fff"/><path d="M24 40h70v34H24z" fill="#FFF3D6"/><path d="M24 49h70v7H24zM24 64h70v10H24z" fill="#A9703F"/><path d="M94 40l14-14v34L94 74z" fill="#E9D3A6"/><path d="M94 49l14-14v7L94 56zM94 64l14-14v10L94 74z" fill="#8A5636"/><path d="M24 40l14-14h70L94 40z" fill="#5B3424"/><g fill="#7A4B33"><circle cx="48" cy="33" r="1.5"/><circle cx="62" cy="30" r="1.5"/><circle cx="78" cy="34" r="1.5"/><circle cx="90" cy="30" r="1.5"/></g></symbol>
+<symbol id="c-sufle" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><path d="M30 42c0-15 13-24 30-24s30 9 30 24z" fill="#EBD3A0"/><path d="M44 26l6 8-4 6M64 22l-3 9 7 6M78 30l-5 7" stroke="#B98A3E" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 44h64l-5 31a5 5 0 0 1-5 4H38a5 5 0 0 1-5-4z" fill="#fff"/><g stroke="#E3D6C3" stroke-width="2" stroke-linecap="round"><path d="M38 50l2 23M47 50l1.5 23M56 50l.5 23M65 50l-.5 23M74 50l-1.5 23M82 50l-2 23"/></g><rect x="25" y="40" width="70" height="8" rx="4" fill="#fff"/></symbol>
+<symbol id="c-magnolia" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="28" ry="4.5" fill="#000" opacity=".3"/><path d="M34 20h52l-6 55a5 5 0 0 1-5 5H45a5 5 0 0 1-5-5z" fill="#fff" opacity=".45"/><path d="M37.6 32h44.8l-4.6 42a3 3 0 0 1-3 3H45.2a3 3 0 0 1-3-3z" fill="#F1E2BF"/><ellipse cx="60" cy="32" rx="22.4" ry="5" fill="#FBF3DD"/><path d="M45 40l3 30" stroke="#fff" stroke-width="3" opacity=".7" stroke-linecap="round"/></symbol>
+<symbol id="c-sutlac" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><path d="M20 40h80c0 22-14 38-40 38S20 62 20 40z" fill="#DDB96E"/><path d="M26 52c4 12 14 20 30 22" stroke="#fff" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/><ellipse cx="60" cy="40" rx="40" ry="11" fill="#B98A3E"/><ellipse cx="60" cy="40" rx="35" ry="8" fill="#FFF8E6"/><path d="M40 40q10-5 20 0t20 0" stroke="#EADBB8" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="c-trilece" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><ellipse cx="62" cy="76" rx="50" ry="7" fill="#fff"/><path d="M24 40h66v34H24z" fill="#FFE9B5"/><path d="M90 40l14-12v34L90 74z" fill="#F1D08A"/><g fill="#E9C877" opacity=".8"><circle cx="36" cy="56" r="1.6"/><circle cx="50" cy="62" r="1.6"/><circle cx="64" cy="54" r="1.6"/><circle cx="78" cy="64" r="1.6"/></g><path d="M24 40l14-12h66L90 40z" style="fill:var(--ic)"/><path d="M24 40h66v6c-4 0-4 8-8 8s-4-8-9-8-4 12-9 12-4-12-9-12-4 7-8 7-4-7-8-7-4 5-7 5-4-5-8-5z" style="fill:var(--ic)"/><path d="M90 40l14-12v6c-3 2-3 9-6 11s-3-5-8 1z" style="fill:var(--ic)" opacity=".85"/></symbol>
+<symbol id="c-bal" viewBox="0 0 120 90"><circle cx="60" cy="45" r="38" fill="#fff"/><circle cx="60" cy="45" r="29" fill="#F4EADB"/><g style="fill:var(--ic)"><ellipse cx="46" cy="44" rx="8" ry="6" transform="rotate(-25 46 44)"/><ellipse cx="62" cy="38" rx="8" ry="6" transform="rotate(20 62 38)"/><ellipse cx="72" cy="50" rx="8" ry="6" transform="rotate(-40 72 50)"/><ellipse cx="54" cy="56" rx="8" ry="6" transform="rotate(10 54 56)"/><ellipse cx="60" cy="47" rx="7" ry="5.5"/></g><path d="M38 50q8-14 16-2t14-8 10 12" stroke="#F0A93B" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="78" cy="56" r="3" fill="#F0A93B"/><path d="M84 26l22-18" stroke="#B5722A" stroke-width="4" stroke-linecap="round"/><g transform="rotate(-39 80 30)"><rect x="70" y="24" width="20" height="13" rx="6" fill="#D9A557"/><path d="M75 24v13M80 24v13M85 24v13" stroke="#B5722A" stroke-width="1.8"/></g></symbol>
+<symbol id="c-klos" viewBox="0 0 120 90"><ellipse cx="60" cy="82" rx="38" ry="5" fill="#000" opacity=".3"/><path d="M20 68a40 36 0 0 1 80 0z" fill="#E6CD95"/><path d="M32 60a29 27 0 0 1 15-22" stroke="#fff" stroke-width="4" fill="none" opacity=".65" stroke-linecap="round"/><circle cx="60" cy="27" r="6" fill="#B98A3E"/><rect x="10" y="67" width="100" height="8" rx="4" fill="#fff"/></symbol>
+</defs></svg>
+
+<div id="uyg">
+<main id="ana">
+<div id="marka">
+<header id="ust" class="koyu">
+<svg class="dallar" viewBox="0 0 150 120" aria-hidden="true"><use href="#dal" width="30" height="120" transform="translate(52 14) rotate(-16 15 120)"/><use href="#dal" width="30" height="120" transform="translate(84 2)"/><use href="#dal" width="30" height="120" transform="translate(112 16) rotate(15 15 120)"/></svg>
+<h1 tabindex="-1">Lavender Lounge</h1>
+<p>Arnavutköy</p>
+</header>
+<div class="imza"><button type="button" id="imza-ac" aria-expanded="false" aria-controls="imza-kart" aria-label="Tasarım bilgisi" hidden disabled><svg viewBox="4 0 22 66" aria-hidden="true"><use href="#dal" width="30" height="120"/></svg></button><p id="imza-kart" hidden>Tasarım: Melih · <a href="https://instagram.com/melih.senyigit" target="_blank" rel="noopener noreferrer" aria-label="Instagram @melih.senyigit">@melih.senyigit</a></p></div>
+<div class="tente" aria-hidden="true"></div>
+</div>
+<div class="serit-sar" id="yapiskan"><a class="cip basa" id="basa" href="#ust" aria-label="Menünün başına dön"><svg class="ikon" aria-hidden="true"><use href="#i-yukari"/></svg></a><button class="cip ara-ac" id="ara-ac" type="button" aria-label="Menüde ara" disabled><svg class="ikon" aria-hidden="true"><use href="#i-ara"/></svg></button><nav id="serit" aria-label="Bölümler"><a class="cip" href="#b-cay" data-hedef="b-cay">Çay</a><a class="cip" href="#b-sogukicecek" data-hedef="b-sogukicecek">Soğuk</a><a class="cip" href="#b-kahve" data-hedef="b-kahve">Kahve</a><a class="cip" href="#b-tatli" data-hedef="b-tatli">Tatlı</a><a class="cip" href="#b-tavuk" data-hedef="b-tavuk">Tavuk</a><a class="cip" href="#b-et" data-hedef="b-et">Et</a><a class="cip" href="#b-tost" data-hedef="b-tost">Tost, Gözleme</a><a class="cip" href="#b-burger" data-hedef="b-burger">Burger, Wrap</a><a class="cip" href="#b-makarna" data-hedef="b-makarna">Makarna</a><a class="cip" href="#b-atistir" data-hedef="b-atistir">Atıştırmalık</a><a class="cip" href="#b-sogukkahve" data-hedef="b-sogukkahve">Soğuk Kahve</a><a class="cip" href="#b-taze" data-hedef="b-taze">Taze Sıkılmış</a><a class="cip" href="#b-kahvalti" data-hedef="b-kahvalti">Kahvaltı</a><a class="cip" href="#b-ozel" data-hedef="b-ozel">Özel Kahve</a><a class="cip" href="#b-milkshake" data-hedef="b-milkshake">Milkshake</a><a class="cip" href="#b-salata" data-hedef="b-salata">Salata</a><a class="cip" href="#b-kokteyl" data-hedef="b-kokteyl">Kokteyl</a><a class="cip" href="#b-ekstra" data-hedef="b-ekstra">Ekstra</a></nav>
+<div class="ara" id="ara-kutu" role="search">
+<svg class="ikon" aria-hidden="true"><use href="#i-ara"/></svg>
+<input id="ara" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Menüde ara" aria-label="Menüde ara">
+<button id="ara-sil" type="button" aria-label="Aramayı temizle" hidden disabled>✕</button>
+</div>
+<button class="cip geri" id="ara-kapat" type="button" disabled>‹ Geri</button>
+</div>
+<div id="acilis">
+<section id="hizli" aria-labelledby="hz-b">
+<div class="hz-bas"><h2 id="hz-b">Hızlı ekle</h2><p>Sipariş göndermez; garsona gösterin.</p></div>
+<ul class="ayri"><li class="urun sat buyuk" data-id="demleme-cay" data-fiyat="30"><span class="tas k"><svg class="ikon" aria-hidden="true"><use href="#i-cay"/></svg></span><div class="u-ad"><span class="u-isim">Demleme Çay</span><span class="u-fiyat">30 ₺</span></div><button class="eksi" aria-label="Demleme Çay: bir azalt" disabled>−</button><button class="arti" disabled>+</button><span class="say">0</span></li><li class="cay-serit"><span>Masaya çay<br>tek dokunuşla</span><button type="button" data-cay="2" aria-label="Masaya 2 Demleme Çay ekle, 60 lira" disabled>2 çay</button><button type="button" data-cay="4" class="ana" aria-label="Masaya 4 Demleme Çay ekle, 120 lira" disabled>4 çay</button><button type="button" data-cay="6" aria-label="Masaya 6 Demleme Çay ekle, 180 lira" disabled>6 çay</button></li><li class="urun sat buyuk" data-id="su" data-fiyat="40"><span class="tas m"><svg class="ikon" aria-hidden="true"><use href="#i-sise"/></svg></span><div class="u-ad"><span class="u-isim">Su</span><span class="u-fiyat">40 ₺</span></div><button class="eksi" aria-label="Su: bir azalt" disabled>−</button><button class="arti" disabled>+</button><span class="say">0</span></li><li class="urun sat buyuk" data-id="kola" data-fiyat="95"><span class="tas "><svg class="ikon" aria-hidden="true"><use href="#i-bardak"/></svg></span><div class="u-ad"><span class="u-isim">Kola</span><span class="u-fiyat">95 ₺</span></div><button class="eksi" aria-label="Kola: bir azalt" disabled>−</button><button class="arti" disabled>+</button><span class="say">0</span></li><li class="urun sat buyuk" data-id="turk-kahvesi" data-fiyat="125"><span class="tas y"><svg class="ikon" aria-hidden="true"><use href="#i-kahve"/></svg></span><div class="u-ad"><span class="u-isim">Türk Kahvesi</span><span class="u-fiyat">125 ₺</span></div><button class="eksi" aria-label="Türk Kahvesi: bir azalt" disabled>−</button><button class="arti" disabled>+</button><span class="say">0</span></li></ul>
+<a class="okey-gir koyu" id="okey-ac" href="#b-atistir"><span class="tas k"><svg class="ikon" aria-hidden="true"><use href="#i-tas"/></svg></span><span><b>Okey masası</b><span>Ortaya atıştırmalık, içecek, tatlı</span></span><i aria-hidden="true">›</i></a>
+<nav class="kisayol" aria-label="Kısayollar"><a href="#b-tatli"><svg class="ikon" aria-hidden="true"><use href="#i-tatli"/></svg>Tatlı</a><a href="#b-sogukicecek"><svg class="ikon" aria-hidden="true"><use href="#i-sise"/></svg>Soğuk içecek</a><a href="#b-tavuk"><svg class="ikon" aria-hidden="true"><use href="#i-catal"/></svg>Yemek</a></nav>
+</section>
+</div>
+
+<section id="fikirler" aria-labelledby="f-b">
+<h2 id="f-b">Birlikte iyi gider</h2>
+<p>Öneridir. Her ürün kendi fiyatıyla listenize eklenir.</p>
+<ul class="f-ray" id="f-ray"><li class="fikir"><h3>Çay ve tatlı</h3><ul><li>Demleme Çay</li><li>Magnolia</li></ul><button type="button" data-set="0" disabled>İkisini listeme ekle</button></li><li class="fikir"><h3>Kahve ve tatlı</h3><ul><li>Türk Kahvesi</li><li>San Sebastian</li></ul><button type="button" data-set="1" disabled>İkisini listeme ekle</button></li><li class="fikir"><h3>Okey masasına</h3><ul><li>4 Demleme Çay</li><li>Çerez Tabağı</li></ul><button type="button" data-set="2" disabled>Hepsini listeme ekle</button></li></ul>
+</section>
+
+<noscript><p>Liste özelliği için JavaScript gerekir. Ürünler ve fiyatlar aşağıdadır; siparişinizi garsona söyleyin.</p></noscript>
+<div id="tum">
+<section class="bolum" id="b-cay" aria-labelledby="bb-cay" data-kisa="Çay" data-tur="sicak" data-ikon="cay" data-ara="sicak icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-cay"/></svg></span><h2 id="bb-cay" tabindex="-1">Çay ve Bitki Çayları</h2><span>8 ürün</span></div>
+<h3 class="g-bas">Çay</h3>
+<ul class="kart"><li class="urun sat" data-id="demleme-cay" data-fiyat="30"><div class="u-ad"><span class="u-isim">Demleme Çay</span></div><span class="u-fiyat">30 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="fincan-cay" data-fiyat="60"><div class="u-ad"><span class="u-isim">Fincan Çay</span></div><span class="u-fiyat">60 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Bitki çayları</h3>
+<ul class="kart"><li class="urun sat" data-id="ihlamur" data-fiyat="180"><div class="u-ad"><span class="u-isim">Ihlamur</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kusburnu" data-fiyat="180"><div class="u-ad"><span class="u-isim">Kuşburnu</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="nane-limon" data-fiyat="180"><div class="u-ad"><span class="u-isim">Nane Limon</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="papatya" data-fiyat="180"><div class="u-ad"><span class="u-isim">Papatya</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="rezene" data-fiyat="180"><div class="u-ad"><span class="u-isim">Rezene</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="yesil-cay" data-fiyat="180"><div class="u-ad"><span class="u-isim">Yeşil Çay</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li></ul></section><aside class="oneri koyu" aria-label="Tatlı önerisi"></aside>
+<section class="bolum" id="b-sogukicecek" aria-labelledby="bb-sogukicecek" data-kisa="Soğuk İçecek" data-tur="soguk" data-ikon="sise" data-ara="mesrubat gazoz"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-sise"/></svg></span><h2 id="bb-sogukicecek" tabindex="-1">Soğuk İçecekler</h2><span>10 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="su" data-fiyat="40"><div class="u-ad"><span class="u-isim">Su</span></div><span class="u-fiyat">40 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kola" data-fiyat="95"><div class="u-ad"><span class="u-isim">Kola</span></div><span class="u-fiyat">95 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="fuse-tea" data-fiyat="95"><div class="u-ad"><span class="u-isim">Fuse Tea</span></div><span class="u-fiyat">95 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="soda" data-fiyat="70"><div class="u-ad"><span class="u-isim">Soda</span></div><span class="u-fiyat">70 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="meyveli-soda" data-fiyat="80"><div class="u-ad"><span class="u-isim">Meyveli Soda</span></div><span class="u-fiyat">80 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="fanta" data-fiyat="95"><div class="u-ad"><span class="u-isim">Fanta</span></div><span class="u-fiyat">95 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sprite" data-fiyat="95"><div class="u-ad"><span class="u-isim">Sprite</span></div><span class="u-fiyat">95 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="meyve-suyu" data-fiyat="95"><div class="u-ad"><span class="u-isim">Meyve Suyu</span></div><span class="u-fiyat">95 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="churchill" data-fiyat="120"><div class="u-ad"><span class="u-isim">Churchill</span></div><span class="u-fiyat">120 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="red-bull" data-fiyat="180"><div class="u-ad"><span class="u-isim">Red Bull</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-kahve" aria-labelledby="bb-kahve" data-kisa="Kahve" data-tur="sicak" data-ikon="kahve" data-ara="sicak icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-kahve"/></svg></span><h2 id="bb-kahve" tabindex="-1">Kahveler</h2><span>22 ürün</span></div>
+<h3 class="g-bas">Türk kahvesi, menengiç, dibek</h3>
+<ul class="kart"><li class="urun sat" data-id="turk-kahvesi" data-fiyat="125"><div class="u-ad"><span class="u-isim">Türk Kahvesi</span><span class="u-rozet">Çok tercih edilen</span></div><span class="u-fiyat">125 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="double-turk-kahvesi" data-fiyat="140"><div class="u-ad"><span class="u-isim">Double Türk Kahvesi</span></div><span class="u-fiyat">140 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sutlu-turk-kahvesi" data-fiyat="130"><div class="u-ad"><span class="u-isim">Sütlü Türk Kahvesi</span></div><span class="u-fiyat">130 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="menengic-kahvesi" data-fiyat="140"><div class="u-ad"><span class="u-isim">Menengiç Kahvesi</span></div><span class="u-fiyat">140 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="double-menengic-kahvesi" data-fiyat="165"><div class="u-ad"><span class="u-isim">Double Menengiç Kahvesi</span></div><span class="u-fiyat">165 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="dibek-kahvesi" data-fiyat="140"><div class="u-ad"><span class="u-isim">Dibek Kahvesi</span></div><span class="u-fiyat">140 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="double-dibek-kahvesi" data-fiyat="165"><div class="u-ad"><span class="u-isim">Double Dibek Kahvesi</span></div><span class="u-fiyat">165 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Klasik kahveler</h3>
+<ul class="kart"><li class="urun sat" data-id="latte" data-fiyat="170"><div class="u-ad"><span class="u-isim">Latte</span><span class="u-rozet">Çok tercih edilen</span></div><span class="u-fiyat">170 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="espresso" data-fiyat="130"><div class="u-ad"><span class="u-isim">Espresso</span></div><span class="u-fiyat">130 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="americano" data-fiyat="165"><div class="u-ad"><span class="u-isim">Americano</span></div><span class="u-fiyat">165 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="cortado" data-fiyat="160"><div class="u-ad"><span class="u-isim">Cortado</span></div><span class="u-fiyat">160 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="cappuccino" data-fiyat="170"><div class="u-ad"><span class="u-isim">Cappuccino</span></div><span class="u-fiyat">170 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="flat-white" data-fiyat="170"><div class="u-ad"><span class="u-isim">Flat White</span></div><span class="u-fiyat">170 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="filtre-kahve" data-fiyat="155"><div class="u-ad"><span class="u-isim">Filtre Kahve</span></div><span class="u-fiyat">155 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Latte ve mocha çeşitleri</h3>
+<ul class="kart"><li class="urun sat" data-id="caramel-latte" data-fiyat="200"><div class="u-ad"><span class="u-isim">Caramel Latte</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="citrus-latte" data-fiyat="220"><div class="u-ad"><span class="u-isim">Citrus Latte</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="lotus-latte" data-fiyat="240"><div class="u-ad"><span class="u-isim">Lotus Latte</span></div><span class="u-fiyat">240 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="matcha-latte" data-fiyat="240"><div class="u-ad"><span class="u-isim">Matcha Latte</span></div><span class="u-fiyat">240 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="mocha" data-fiyat="200"><div class="u-ad"><span class="u-isim">Mocha</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="white-mocha" data-fiyat="200"><div class="u-ad"><span class="u-isim">White Mocha</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Sıcak çikolata ve sahlep</h3>
+<ul class="kart"><li class="urun sat" data-id="sicak-cikolata" data-fiyat="200"><div class="u-ad"><span class="u-isim">Sıcak Çikolata</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sahlep" data-fiyat="200"><div class="u-ad"><span class="u-isim">Sahlep</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li></ul></section><aside class="oneri koyu" aria-label="Tatlı önerisi"></aside>
+<section class="bolum tv koyu" id="b-tatli" aria-labelledby="bb-tatli" data-kisa="Tatlı" data-tur="tatli" data-ikon="tatli" data-ara="pasta"><div class="tente" aria-hidden="true"></div><div class="b-bas"><h2 id="bb-tatli" tabindex="-1">Tatlılar</h2><span>12 ürün</span></div><p class="c-not">Çizimler temsilidir, fotoğraf değildir.</p>
+<ul class="tk-izgara"><li class="urun tk genis" data-id="magnolia" data-fiyat="250" data-ciz="magnolia"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-magnolia"/></svg><span class="u-fiyat">250 ₺</span></div><div class="u-ad"><span class="u-isim">Magnolia</span><span class="u-rozet">Çok tercih edilen</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="san-sebastian" data-fiyat="250" data-ciz="sanseb"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-sanseb"/></svg><span class="u-fiyat">250 ₺</span></div><div class="u-ad"><span class="u-isim">San Sebastian</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="sutlac" data-fiyat="250" data-ciz="sutlac"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-sutlac"/></svg><span class="u-fiyat">250 ₺</span></div><div class="u-ad"><span class="u-isim">Sütlaç</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="tiramisu" data-fiyat="300" data-ciz="tiramisu"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-tiramisu"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Tiramisu</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="sufle" data-fiyat="275" data-ciz="sufle"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-sufle"/></svg><span class="u-fiyat">275 ₺</span></div><div class="u-ad"><span class="u-isim">Sufle</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="karamelli-trilece" data-fiyat="300" data-ciz="trilece" data-renk="#D08A2E"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true" style="--ic:#D08A2E"><use href="#c-trilece"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Karamelli Trileçe</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="frambuazli-trilece" data-fiyat="300" data-ciz="trilece" data-renk="#C93A63"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true" style="--ic:#C93A63"><use href="#c-trilece"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Frambuazlı Trileçe</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="balli-ceviz" data-fiyat="300" data-ciz="bal" data-renk="#8A5636"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true" style="--ic:#8A5636"><use href="#c-bal"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Ballı Ceviz</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="balli-fistik" data-fiyat="300" data-ciz="bal" data-renk="#D9BC7C"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true" style="--ic:#D9BC7C"><use href="#c-bal"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Ballı Fıstık</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="fistik-aski" data-fiyat="300" data-ciz="klos"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-klos"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Fıstık Aşkı</span></div><button class="arti" disabled>+</button></li><li class="urun tk" data-id="lotus-kup" data-fiyat="300" data-ciz="klos"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-klos"/></svg><span class="u-fiyat">300 ₺</span></div><div class="u-ad"><span class="u-isim">Lotus Küp</span></div><button class="arti" disabled>+</button></li><li class="urun tk genis" data-id="meyve-tabagi" data-fiyat="600" data-ciz="klos"><div class="tk-g"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#c-klos"/></svg><span class="u-fiyat">600 ₺</span></div><div class="u-ad"><span class="u-isim">Meyve Tabağı</span></div><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-tavuk" aria-labelledby="bb-tavuk" data-kisa="Tavuk" data-tur="yemek" data-ikon="tavuk" data-ara="yemek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-tavuk"/></svg></span><h2 id="bb-tavuk" tabindex="-1">Tavuklu Ana Yemekler</h2><span>8 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="kori-soslu-tavuk" data-fiyat="390"><div class="u-ad"><span class="u-isim">Köri Soslu Tavuk</span><span class="u-rozet">Çok tercih edilen</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="izgara-tavuk" data-fiyat="370"><div class="u-ad"><span class="u-isim">Izgara Tavuk</span></div><span class="u-fiyat">370 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="tavuk-sinitzel" data-fiyat="370"><div class="u-ad"><span class="u-isim">Tavuk Şinitzel</span></div><span class="u-fiyat">370 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="mantar-soslu-tavuk-sinitzel" data-fiyat="390"><div class="u-ad"><span class="u-isim">Mantar Soslu Tavuk Şinitzel</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="mantarli-soslu-tavuk" data-fiyat="390"><div class="u-ad"><span class="u-isim">Mantarlı Soslu Tavuk</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="meksika-soslu-tavuk" data-fiyat="390"><div class="u-ad"><span class="u-isim">Meksika Soslu Tavuk</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="soya-soslu-tavuk" data-fiyat="390"><div class="u-ad"><span class="u-isim">Soya Soslu Tavuk</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="tavuklu-cokertme-kebabi" data-fiyat="390"><div class="u-ad"><span class="u-isim">Tavuklu Çökertme Kebabı</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li></ul></section><aside class="oneri koyu" aria-label="Tatlı önerisi"></aside>
+<section class="bolum" id="b-et" aria-labelledby="bb-et" data-kisa="Et" data-tur="yemek" data-ikon="et" data-ara="yemek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-et"/></svg></span><h2 id="bb-et" tabindex="-1">Kırmızı Etler</h2><span>6 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="izgara-kofte" data-fiyat="450"><div class="u-ad"><span class="u-isim">Izgara Köfte</span></div><span class="u-fiyat">450 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kofteli-begendi" data-fiyat="500"><div class="u-ad"><span class="u-isim">Köfteli Beğendi</span></div><span class="u-fiyat">500 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="et-cokertme-kebabi" data-fiyat="550"><div class="u-ad"><span class="u-isim">Et Çökertme Kebabı</span></div><span class="u-fiyat">550 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="et-fajita" data-fiyat="550"><div class="u-ad"><span class="u-isim">Et Fajita</span></div><span class="u-fiyat">550 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="biftek" data-fiyat="800"><div class="u-ad"><span class="u-isim">Biftek</span></div><span class="u-fiyat">800 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="pirzola" data-fiyat="900"><div class="u-ad"><span class="u-isim">Pirzola</span></div><span class="u-fiyat">900 ₺</span><button class="arti" disabled>+</button></li></ul></section><aside class="oneri koyu" aria-label="Tatlı önerisi"></aside>
+<section class="bolum" id="b-tost" aria-labelledby="bb-tost" data-kisa="Tost, Gözleme" data-tur="yemek" data-ikon="tost" data-ara="yemek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-tost"/></svg></span><h2 id="bb-tost" tabindex="-1">Tost, Gözleme, Sandviç</h2><span>13 ürün</span></div>
+<h3 class="g-bas">Tostlar</h3>
+<ul class="kart"><li class="urun sat" data-id="kasarli-tost" data-fiyat="210"><div class="u-ad"><span class="u-isim">Kaşarlı Tost</span></div><span class="u-fiyat">210 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="beyaz-peynirli-tost" data-fiyat="210"><div class="u-ad"><span class="u-isim">Beyaz Peynirli Tost</span></div><span class="u-fiyat">210 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sucuklu-kasarli-tost" data-fiyat="270"><div class="u-ad"><span class="u-isim">Sucuklu Kaşarlı Tost</span></div><span class="u-fiyat">270 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kavurmali-kasarli-tost" data-fiyat="300"><div class="u-ad"><span class="u-isim">Kavurmalı Kaşarlı Tost</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Gözlemeler</h3>
+<ul class="kart"><li class="urun sat" data-id="kasarli-gozleme" data-fiyat="250"><div class="u-ad"><span class="u-isim">Kaşarlı Gözleme</span></div><span class="u-fiyat">250 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="beyaz-peynirli-gozleme" data-fiyat="250"><div class="u-ad"><span class="u-isim">Beyaz Peynirli Gözleme</span></div><span class="u-fiyat">250 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sucuklu-kasarli-gozleme" data-fiyat="270"><div class="u-ad"><span class="u-isim">Sucuklu Kaşarlı Gözleme</span></div><span class="u-fiyat">270 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kavurmali-kasarli-gozleme" data-fiyat="300"><div class="u-ad"><span class="u-isim">Kavurmalı Kaşarlı Gözleme</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Soğuk sandviçler</h3>
+<ul class="kart"><li class="urun sat" data-id="kasarli-sandvic" data-fiyat="200"><div class="u-ad"><span class="u-isim">Kaşarlı Sandviç</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="beyaz-peynirli-sandvic" data-fiyat="200"><div class="u-ad"><span class="u-isim">Beyaz Peynirli Sandviç</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="vejetaryen-sandvic" data-fiyat="200"><div class="u-ad"><span class="u-isim">Vejetaryen Sandviç</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="salamli-sandvic" data-fiyat="250"><div class="u-ad"><span class="u-isim">Salamlı Sandviç</span></div><span class="u-fiyat">250 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kasarli-salamli-sandvic" data-fiyat="250"><div class="u-ad"><span class="u-isim">Kaşarlı Salamlı Sandviç</span></div><span class="u-fiyat">250 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-burger" aria-labelledby="bb-burger" data-kisa="Burger, Wrap" data-tur="yemek" data-ikon="burger" data-ara="yemek durum"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-burger"/></svg></span><h2 id="bb-burger" tabindex="-1">Hamburger ve Wrap</h2><span>4 ürün</span></div>
+<h3 class="g-bas">Hamburger</h3>
+<ul class="kart"><li class="urun sat" data-id="klasik-hamburger" data-fiyat="360"><div class="u-ad"><span class="u-isim">Klasik Hamburger</span></div><span class="u-fiyat">360 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="duble-hamburger" data-fiyat="470"><div class="u-ad"><span class="u-isim">Duble Hamburger</span></div><span class="u-fiyat">470 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Wrap</h3>
+<ul class="kart"><li class="urun sat" data-id="tavuk-wrap" data-fiyat="330"><div class="u-ad"><span class="u-isim">Tavuk Wrap</span></div><span class="u-fiyat">330 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="et-wrap" data-fiyat="390"><div class="u-ad"><span class="u-isim">Et Wrap</span></div><span class="u-fiyat">390 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-makarna" aria-labelledby="bb-makarna" data-kisa="Makarna" data-tur="yemek" data-ikon="kase" data-ara="yemek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-kase"/></svg></span><h2 id="bb-makarna" tabindex="-1">Makarna</h2><span>10 ürün</span></div>
+<h3 class="g-bas">Penne</h3>
+<ul class="kart"><li class="urun sat" data-id="kremali-sade-penne" data-fiyat="300"><div class="u-ad"><span class="u-isim">Kremalı Sade Penne</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kremali-mantarli-penne" data-fiyat="320"><div class="u-ad"><span class="u-isim">Kremalı Mantarlı Penne</span></div><span class="u-fiyat">320 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kremali-kori-soslu-penne" data-fiyat="300"><div class="u-ad"><span class="u-isim">Kremalı Köri Soslu Penne</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kremali-mantarli-tavuklu-penne" data-fiyat="360"><div class="u-ad"><span class="u-isim">Kremalı Mantarlı Tavuklu Penne</span></div><span class="u-fiyat">360 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kremali-tavuklu-kori-soslu-penne" data-fiyat="360"><div class="u-ad"><span class="u-isim">Kremalı Tavuklu Köri Soslu Penne</span></div><span class="u-fiyat">360 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="penne-arrabbiata" data-fiyat="300"><div class="u-ad"><span class="u-isim">Penne Arrabbiata</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Fettuccine ve spaghetti</h3>
+<ul class="kart"><li class="urun sat" data-id="fettuccine" data-fiyat="300"><div class="u-ad"><span class="u-isim">Fettuccine</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="tavuklu-fettuccine" data-fiyat="360"><div class="u-ad"><span class="u-isim">Tavuklu Fettuccine</span></div><span class="u-fiyat">360 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="spaghetti-arrabbiata" data-fiyat="300"><div class="u-ad"><span class="u-isim">Spaghetti Arrabbiata</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Mantı</h3>
+<ul class="kart"><li class="urun sat" data-id="manti" data-fiyat="350"><div class="u-ad"><span class="u-isim">Mantı</span></div><span class="u-fiyat">350 ₺</span><button class="arti" disabled>+</button></li></ul></section><aside class="oneri koyu" aria-label="Tatlı önerisi"></aside>
+<section class="bolum" id="b-atistir" aria-labelledby="bb-atistir" data-kisa="Atıştırmalık" data-tur="atistir" data-ikon="cips" data-ara="aperatif ortaya"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-cips"/></svg></span><h2 id="bb-atistir" tabindex="-1">Atıştırmalıklar</h2><span>6 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="cerez-tabagi" data-fiyat="350"><div class="u-ad"><span class="u-isim">Çerez Tabağı</span></div><span class="u-fiyat">350 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="parmak-patates-tabagi" data-fiyat="190"><div class="u-ad"><span class="u-isim">Parmak Patates Tabağı</span></div><span class="u-fiyat">190 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sigara-boregi-tabagi" data-fiyat="240"><div class="u-ad"><span class="u-isim">Sigara Böreği Tabağı</span></div><span class="u-fiyat">240 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sosis-tabagi" data-fiyat="280"><div class="u-ad"><span class="u-isim">Sosis Tabağı</span></div><span class="u-fiyat">280 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="citir-tavuk-tabagi" data-fiyat="320"><div class="u-ad"><span class="u-isim">Çıtır Tavuk Tabağı</span></div><span class="u-fiyat">320 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="la-lavender-kombo-tabagi" data-fiyat="370"><div class="u-ad"><span class="u-isim">La Lavender Kombo Tabağı</span></div><span class="u-fiyat">370 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-sogukkahve" aria-labelledby="bb-sogukkahve" data-kisa="Soğuk Kahve" data-tur="sogukkahve" data-ikon="buz" data-ara="buzlu icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-buz"/></svg></span><h2 id="bb-sogukkahve" tabindex="-1">Soğuk Kahveler</h2><span>8 ürün</span></div>
+<h3 class="g-bas">Ice kahveler</h3>
+<ul class="kart"><li class="urun sat" data-id="ice-americano" data-fiyat="180"><div class="u-ad"><span class="u-isim">Ice Americano</span></div><span class="u-fiyat">180 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ice-latte" data-fiyat="190"><div class="u-ad"><span class="u-isim">Ice Latte</span></div><span class="u-fiyat">190 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ice-latte-caramel" data-fiyat="225"><div class="u-ad"><span class="u-isim">Ice Latte Caramel</span></div><span class="u-fiyat">225 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ice-mocha" data-fiyat="225"><div class="u-ad"><span class="u-isim">Ice Mocha</span></div><span class="u-fiyat">225 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ice-white-mocha" data-fiyat="225"><div class="u-ad"><span class="u-isim">Ice White Mocha</span></div><span class="u-fiyat">225 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ice-white-chocolate-mocha" data-fiyat="225"><div class="u-ad"><span class="u-isim">Ice White Chocolate Mocha</span></div><span class="u-fiyat">225 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Frappe</h3>
+<ul class="kart"><li class="urun sat" data-id="frappe" data-fiyat="300"><div class="u-ad"><span class="u-isim">Frappe</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="karamel-frappe" data-fiyat="225"><div class="u-ad"><span class="u-isim">Karamel Frappe</span></div><span class="u-fiyat">225 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-taze" aria-labelledby="bb-taze" data-kisa="Taze Sıkılmış" data-tur="soguk" data-ikon="meyve" data-ara="icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-meyve"/></svg></span><h2 id="bb-taze" tabindex="-1">Taze Sıkılmış Ürünler</h2><span>4 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="portakal-suyu" data-fiyat="300"><div class="u-ad"><span class="u-isim">Portakal Suyu</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="nar-suyu" data-fiyat="300"><div class="u-ad"><span class="u-isim">Nar Suyu</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="atom" data-fiyat="300"><div class="u-ad"><span class="u-isim">Atom</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="findikli-atom" data-fiyat="350"><div class="u-ad"><span class="u-isim">Fındıklı Atom</span></div><span class="u-fiyat">350 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-kahvalti" aria-labelledby="bb-kahvalti" data-kisa="Kahvaltı" data-tur="yemek" data-ikon="yumurta" data-ara="yumurta"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-yumurta"/></svg></span><h2 id="bb-kahvalti" tabindex="-1">Kahvaltı</h2><span>12 ürün</span></div>
+<h3 class="g-bas">Kahvaltı tabağı</h3>
+<ul class="kart"><li class="urun sat acikli" data-id="la-lavender-kahvalti-tabagi" data-fiyat="400"><div class="u-ad"><span class="u-isim">La Lavender Kahvaltı Tabağı</span></div><span class="u-fiyat">400 ₺</span><button class="arti" disabled>+</button><span class="u-ac">Mevsim yeşillikleri eşliğinde beyaz peynir, top peynir, burgu peynir, yeşil zeytin, siyah zeytin, domates, salatalık, kuru incir, kuru kayısı, ceviz, vişne reçeli, çilek reçeli, bal ve kaymak ile servis edilir.</span></li></ul>
+<h3 class="g-bas">Menemen</h3>
+<ul class="kart"><li class="urun sat" data-id="menemen" data-fiyat="200"><div class="u-ad"><span class="u-isim">Menemen</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kasarli-menemen" data-fiyat="220"><div class="u-ad"><span class="u-isim">Kaşarlı Menemen</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sucuklu-menemen" data-fiyat="240"><div class="u-ad"><span class="u-isim">Sucuklu Menemen</span></div><span class="u-fiyat">240 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sucuklu-kasarli-menemen" data-fiyat="270"><div class="u-ad"><span class="u-isim">Sucuklu Kaşarlı Menemen</span></div><span class="u-fiyat">270 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Omletler</h3>
+<ul class="kart"><li class="urun sat" data-id="sade-omlet" data-fiyat="200"><div class="u-ad"><span class="u-isim">Sade Omlet</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kasarli-omlet" data-fiyat="220"><div class="u-ad"><span class="u-isim">Kaşarlı Omlet</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="beyaz-peynirli-omlet" data-fiyat="220"><div class="u-ad"><span class="u-isim">Beyaz Peynirli Omlet</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sucuklu-omlet" data-fiyat="240"><div class="u-ad"><span class="u-isim">Sucuklu Omlet</span></div><span class="u-fiyat">240 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kasarli-sucuklu-omlet" data-fiyat="270"><div class="u-ad"><span class="u-isim">Kaşarlı Sucuklu Omlet</span></div><span class="u-fiyat">270 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Granolalar</h3>
+<ul class="kart"><li class="urun sat" data-id="klasik-granola" data-fiyat="300"><div class="u-ad"><span class="u-isim">Klasik Granola</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="chia-tohumlu-granola" data-fiyat="350"><div class="u-ad"><span class="u-isim">Chia Tohumlu Granola</span></div><span class="u-fiyat">350 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-ozel" aria-labelledby="bb-ozel" data-kisa="Özel Kahve" data-tur="sicak" data-ikon="cekirdek" data-ara="sicak icecek kahve"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-cekirdek"/></svg></span><h2 id="bb-ozel" tabindex="-1">Dünya Özel Kahveleri</h2><span>6 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="el-salvador" data-fiyat="220"><div class="u-ad"><span class="u-isim">El Salvador</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="guatemala" data-fiyat="220"><div class="u-ad"><span class="u-isim">Guatemala</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="kenya" data-fiyat="220"><div class="u-ad"><span class="u-isim">Kenya</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="orta-brezilya" data-fiyat="220"><div class="u-ad"><span class="u-isim">Orta Brezilya</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="gold-bre" data-fiyat="220"><div class="u-ad"><span class="u-isim">Gold Bre</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="chemex" data-fiyat="220"><div class="u-ad"><span class="u-isim">Chemex</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-milkshake" aria-labelledby="bb-milkshake" data-kisa="Milkshake" data-tur="soguk" data-ikon="shake" data-ara="soguk icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-shake"/></svg></span><h2 id="bb-milkshake" tabindex="-1">Milkshake'ler</h2><span>5 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="cikolatali-milkshake" data-fiyat="220"><div class="u-ad"><span class="u-isim">Çikolatalı Milkshake</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="cilekli-milkshake" data-fiyat="220"><div class="u-ad"><span class="u-isim">Çilekli Milkshake</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="karamel-milkshake" data-fiyat="220"><div class="u-ad"><span class="u-isim">Karamel Milkshake</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="muzlu-milkshake" data-fiyat="220"><div class="u-ad"><span class="u-isim">Muzlu Milkshake</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="vanilyali-milkshake" data-fiyat="220"><div class="u-ad"><span class="u-isim">Vanilyalı Milkshake</span></div><span class="u-fiyat">220 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-salata" aria-labelledby="bb-salata" data-kisa="Salata" data-tur="yemek" data-ikon="yaprak" data-ara="yemek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-yaprak"/></svg></span><h2 id="bb-salata" tabindex="-1">Salatalar</h2><span>5 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="mevsim-salatasi" data-fiyat="260"><div class="u-ad"><span class="u-isim">Mevsim Salatası</span></div><span class="u-fiyat">260 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="akdeniz-salatasi" data-fiyat="260"><div class="u-ad"><span class="u-isim">Akdeniz Salatası</span></div><span class="u-fiyat">260 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="sezar-salata" data-fiyat="290"><div class="u-ad"><span class="u-isim">Sezar Salata</span></div><span class="u-fiyat">290 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="izgara-tavuklu-salata" data-fiyat="290"><div class="u-ad"><span class="u-isim">Izgara Tavuklu Salata</span></div><span class="u-fiyat">290 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="ton-balikli-salata" data-fiyat="290"><div class="u-ad"><span class="u-isim">Ton Balıklı Salata</span></div><span class="u-fiyat">290 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-kokteyl" aria-labelledby="bb-kokteyl" data-kisa="Kokteyl" data-tur="soguk" data-ikon="kokteyl" data-ara="soguk icecek"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-kokteyl"/></svg></span><h2 id="bb-kokteyl" tabindex="-1">Kokteyller</h2><span>6 ürün</span></div>
+<ul class="kart"><li class="urun sat" data-id="berry-hibiscus" data-fiyat="200"><div class="u-ad"><span class="u-isim">Berry Hibiscus</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="cool-lime" data-fiyat="200"><div class="u-ad"><span class="u-isim">Cool Lime</span></div><span class="u-fiyat">200 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="pina-colada" data-fiyat="120"><div class="u-ad"><span class="u-isim">Piña Colada</span></div><span class="u-fiyat">120 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="cinderella" data-fiyat="300"><div class="u-ad"><span class="u-isim">Cinderella</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="galaxy" data-fiyat="300"><div class="u-ad"><span class="u-isim">Galaxy</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="hawaii" data-fiyat="300"><div class="u-ad"><span class="u-isim">Hawaii</span></div><span class="u-fiyat">300 ₺</span><button class="arti" disabled>+</button></li></ul></section>
+<section class="bolum" id="b-ekstra" aria-labelledby="bb-ekstra" data-kisa="Ekstra" data-tur="ekstra" data-ikon="arti" data-ara="ek ilave"><div class="b-bas"><span class="rozet"><svg class="ikon" aria-hidden="true"><use href="#i-arti"/></svg></span><h2 id="bb-ekstra" tabindex="-1">Ekstralar</h2><span>7 ürün</span></div>
+<h3 class="g-bas">Ekler</h3>
+<ul class="kart"><li class="urun sat" data-id="ekstra-sut" data-fiyat="25"><div class="u-ad"><span class="u-isim">Ekstra Süt</span></div><span class="u-fiyat">25 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="badem-sutu" data-fiyat="25"><div class="u-ad"><span class="u-isim">Badem Sütü</span></div><span class="u-fiyat">25 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="yulaf-sutu" data-fiyat="25"><div class="u-ad"><span class="u-isim">Yulaf Sütü</span></div><span class="u-fiyat">25 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="espresso-extra-shot" data-fiyat="25"><div class="u-ad"><span class="u-isim">Espresso Extra Shot</span></div><span class="u-fiyat">25 ₺</span><button class="arti" disabled>+</button></li><li class="urun sat" data-id="findik" data-fiyat="75"><div class="u-ad"><span class="u-isim">Fındık</span></div><span class="u-fiyat">75 ₺</span><button class="arti" disabled>+</button></li></ul>
+<h3 class="g-bas">Hizmet (garsona söyleyin)</h3>
+<ul class="kart"><li class="urun sat" data-id="sarj-ucreti" data-fiyat="60" data-eklenmez><div class="u-ad"><span class="u-isim">Şarj Ücreti</span><span class="u-ac">Telefonunuzu şarj aletiyle tam doldurma hakkı</span></div><span class="u-fiyat">60 ₺</span></li><li class="urun sat" data-id="sigara-ucreti" data-fiyat="160" data-eklenmez><div class="u-ad"><span class="u-isim">Sigara Ücreti</span></div><span class="u-fiyat">160 ₺</span></li></ul></section>
+</div>
+<div id="gorunum" hidden></div>
+
+<footer class="alt">
+<p class="yorum" hidden><a target="_blank" rel="noopener noreferrer">Bizi Google'da değerlendirmek ister misiniz?</a></p>
+<svg viewBox="0 0 30 120" aria-hidden="true"><use href="#dal"/></svg>
+Fiyatlar Türk lirasıdır. Bu sayfa sipariş göndermez; siparişinizi garsona iletin.
+</footer>
+</main>
+
+<p id="duyuru" class="gizli" role="status" aria-atomic="true"></p>
+
+<div id="altbar">
+<div id="bilgi" hidden>
+<div id="durt" role="region" aria-label="Bildirim" hidden></div>
+<div id="uyari" role="alert" hidden><span></span><button type="button" aria-label="Uyarıyı kapat" disabled>✕</button></div>
+</div>
+<button id="menu-ac" type="button" aria-haspopup="dialog" aria-label="Menü bölümleri: bölüme git ya da başa dön" disabled><svg class="ikon" aria-hidden="true"><use href="#i-izgara"/></svg><span>Menü</span></button>
+<button id="cubuk" class="bosta" type="button" aria-haspopup="dialog" aria-label="Siparişim: liste boş. Listeyi aç." disabled>
+<span class="tas" id="c-adet">0</span>
+<span class="c-yazi"><b>Siparişim</b><span id="c-alt">Listeniz boş</span></span>
+<span class="c-tutar" id="c-tutar" hidden>0 ₺</span>
+</button>
+</div>
+
+<div id="perde" hidden></div>
+<section id="sayfa" role="dialog" aria-modal="true" aria-labelledby="s-baslik" hidden>
+<div class="s-ust">
+<div><h2 id="s-baslik" tabindex="-1">Siparişim</h2><p>Bu liste sipariş göndermez. Garsona bu ekranı gösterin.</p></div>
+<button class="s-kapat" id="s-kapat" type="button" aria-label="Menüye dön" disabled>✕</button>
+</div>
+<div class="s-govde">
+<ul class="kart" id="s-liste"></ul>
+<div id="s-bos" class="bos" hidden><b>Listeniz boş</b>Menüden + ile ürün ekleyin.</div>
+<button type="button" class="tum-don" id="s-geri" hidden disabled>Temizlenen listeyi geri al</button>
+<div id="s-oneri"></div>
+<p class="yorum" hidden><a target="_blank" rel="noopener noreferrer">Bizi Google'da değerlendirmek ister misiniz?</a></p>
+</div>
+<div class="s-alt">
+<div class="s-toplam"><span id="s-adet">0 ürün</span><b id="s-tutar">0 ₺</b></div>
+<div class="s-dugme">
+<button type="button" class="tehlike" id="s-temizle" disabled>Listeyi temizle</button>
+<button type="button" class="ana" id="s-goster" disabled>Garsona göster</button>
+</div>
+</div>
+</section>
+<section id="rehber" role="dialog" aria-modal="true" aria-labelledby="r-baslik" hidden>
+<div class="s-ust">
+<div><h2 id="r-baslik" tabindex="-1">Menü bölümleri</h2></div>
+<button class="s-kapat" id="r-kapat" type="button" aria-label="Kapat" disabled>✕</button>
+</div>
+<div class="r-govde">
+<div class="r-ust"><button type="button" data-r="bas" disabled><svg class="ikon" aria-hidden="true"><use href="#i-yukari"/></svg>Başa dön</button><button type="button" data-r="okey" disabled><svg class="ikon" aria-hidden="true"><use href="#i-tas"/></svg>Okey masası</button></div>
+<ul class="r-izgara"><li><button type="button" data-r="b-cay" disabled><b>Çay</b><span>8 ürün</span></button></li><li><button type="button" data-r="b-sogukicecek" disabled><b>Soğuk İçecek</b><span>10 ürün</span></button></li><li><button type="button" data-r="b-kahve" disabled><b>Kahve</b><span>22 ürün</span></button></li><li><button type="button" data-r="b-tatli" disabled><b>Tatlı</b><span>12 ürün</span></button></li><li><button type="button" data-r="b-tavuk" disabled><b>Tavuk</b><span>8 ürün</span></button></li><li><button type="button" data-r="b-et" disabled><b>Et</b><span>6 ürün</span></button></li><li><button type="button" data-r="b-tost" disabled><b>Tost, Gözleme</b><span>13 ürün</span></button></li><li><button type="button" data-r="b-burger" disabled><b>Burger, Wrap</b><span>4 ürün</span></button></li><li><button type="button" data-r="b-makarna" disabled><b>Makarna</b><span>10 ürün</span></button></li><li><button type="button" data-r="b-atistir" disabled><b>Atıştırmalık</b><span>6 ürün</span></button></li><li><button type="button" data-r="b-sogukkahve" disabled><b>Soğuk Kahve</b><span>8 ürün</span></button></li><li><button type="button" data-r="b-taze" disabled><b>Taze Sıkılmış</b><span>4 ürün</span></button></li><li><button type="button" data-r="b-kahvalti" disabled><b>Kahvaltı</b><span>12 ürün</span></button></li><li><button type="button" data-r="b-ozel" disabled><b>Özel Kahve</b><span>6 ürün</span></button></li><li><button type="button" data-r="b-milkshake" disabled><b>Milkshake</b><span>5 ürün</span></button></li><li><button type="button" data-r="b-salata" disabled><b>Salata</b><span>5 ürün</span></button></li><li><button type="button" data-r="b-kokteyl" disabled><b>Kokteyl</b><span>6 ürün</span></button></li><li><button type="button" data-r="b-ekstra" disabled><b>Ekstra</b><span>7 ürün</span></button></li></ul>
+</div>
+</section>
+</div>
+
+<!--
+  Ürün ve fiyatlar yukarıdaki HTML satırlarında hazırdır (kaynak: veri/menu.json; üretici: kaynak/uret.mjs).
+  Fotoğraf gelince: ilgili ürünün <li> etiketine data-foto="dosya-yolu.jpg" eklemek yeter.
+  Tatlı kartında çizimin yerini alır; öbür satırlarda 56 px küçük görsel olarak belirir.
+-->
+<script>
+(function(){
+'use strict';
+/* AYAR: "Birlikte iyi gider" öneri kartları. İşletme istemezse false yapın; bölüm hiç çizilmez. */
+var SETLER_ACIK = true;
+/* AYAR: Google değerlendirme bağlantısı. Boşken davet hiç görünmez. İşletmenin Google profili doğrulanınca
+"yorum yaz" bağlantısını (https:// ile başlayan) tırnakların arasına yapıştırın. */
+var GOOGLE_YORUM_LINKI = "";
+var ANAHTAR='lavender-siparisim-v2';
+function $(s,k){return (k||document).querySelector(s);}
+function $$(s,k){return Array.prototype.slice.call((k||document).querySelectorAll(s));}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function kat(s){
+return String(s).toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ğ/g,'g').replace(/ü/g,'u')
+.replace(/ö/g,'o').replace(/ç/g,'c').replace(/â/g,'a').replace(/î/g,'i').replace(/ñ/g,'n').replace(/[^a-z0-9]+/g,' ').trim();
+}
+function tl(n){return n.toLocaleString('tr-TR')+' ₺';}
+function ikon(ad){return '<svg class="ikon" aria-hidden="true"><use href="#i-'+ad+'"/></svg>';}
+var urunler=[], idMap={}, bolumler=[];
+var TAS_RENK={sicak:'k',soguk:'m',sogukkahve:'m',atistir:'y'};
+$$('#tum .bolum').forEach(function(s){
+var b={id:s.id.slice(2),ad:$('h2',s).textContent,kisa:s.getAttribute('data-kisa'),tur:s.getAttribute('data-tur'),
+ara:s.getAttribute('data-ara')||'',ikon:s.getAttribute('data-ikon')};
+bolumler.push(b);
+$$('.urun',s).forEach(function(li){
+var gb=li.parentNode.previousElementSibling, ac=$('.u-ac',li);
+var u={id:li.getAttribute('data-id'),ad:$('.u-isim',li).textContent,fiyat:+li.getAttribute('data-fiyat'),bolum:b,
+grup:gb&&gb.classList.contains('g-bas')?gb.textContent:'',rozet:!!$('.u-rozet',li),ac:ac?ac.textContent:'',
+ciz:li.getAttribute('data-ciz')||'',renk:li.getAttribute('data-renk')||'',foto:li.getAttribute('data-foto')||'',
+eklenmez:li.hasAttribute('data-eklenmez')};
+u.adk=kat(u.ad);
+u.ara=kat([u.ad,u.grup,b.ad,b.kisa,b.ara].join(' '));
+urunler.push(u); idMap[u.id]=u;
+});
+});
+function coz(idler){return idler.map(function(id){if(!idMap[id]) console.error('Eksik ürün',id);return idMap[id];}).filter(Boolean);}
+var TATLI={
+cay:['magnolia','balli-ceviz','sutlac'],
+kahve:['magnolia','san-sebastian','tiramisu'],
+yemek:['magnolia','sutlac','karamelli-trilece'],
+genel:['magnolia','san-sebastian','sutlac']
+};
+var ARA_ONERI={
+cay:['Çayın yanına tatlı',TATLI.cay], kahve:['Kahvenin yanına tatlı',TATLI.kahve],
+tavuk:['Yemeğin üstüne tatlı',TATLI.yemek], et:['Yemeğin üstüne tatlı',TATLI.yemek], makarna:['Yemeğin üstüne tatlı',TATLI.yemek]
+};
+var OKEY=[
+['Ortaya',['cerez-tabagi','parmak-patates-tabagi','sigara-boregi-tabagi','sosis-tabagi','citir-tavuk-tabagi','la-lavender-kombo-tabagi','meyve-tabagi']],
+['İçecek',['demleme-cay','su','kola','turk-kahvesi','fuse-tea','soda','latte','fincan-cay']],
+['Tatlı',TATLI.genel]
+];
+var OKEY_HIZLI=['fuse-tea','latte'];
+var SETLER=[
+{ad:'Çay ve tatlı',kalem:[['demleme-cay',1],['magnolia',1]],dugme:'İkisini listeme ekle'},
+{ad:'Kahve ve tatlı',kalem:[['turk-kahvesi',1],['san-sebastian',1]],dugme:'İkisini listeme ekle'},
+{ad:'Okey masasına',kalem:[['demleme-cay',4],['cerez-tabagi',1]],dugme:'Hepsini listeme ekle'}
+];
+var liste={}, okumaHatasi=false;
+try{
+var ham=JSON.parse(localStorage.getItem(ANAHTAR)||'{}');
+Object.keys(ham).forEach(function(id){var n=parseInt(ham[id],10); if(idMap[id]&&!idMap[id].eklenmez&&n>0) liste[id]=Math.min(n,99);});
+}catch(e){okumaHatasi=true;}
+var kayitUyarildi=false, KAYIT_YOK='Liste kaydedilemiyor. Sayfa yenilenirse silinir.';
+function kaydet(){
+try{localStorage.setItem(ANAHTAR,JSON.stringify(liste));}
+catch(e){
+if(kayitUyarildi) return;
+kayitUyarildi=true;
+uyar(KAYIT_YOK);
+}
+}
+function siparisVerisi(){
+var kalemler=Object.keys(liste).map(function(id){var u=idMap[id];
+return {id:id,ad:u.ad,adet:liste[id],birimFiyat:u.fiyat,tutar:liste[id]*u.fiyat};});
+return {kalemler:kalemler,adet:kalemler.reduce(function(a,k){return a+k.adet;},0),
+toplam:kalemler.reduce(function(a,k){return a+k.tutar;},0),paraBirimi:'TRY'};
+}
+window.lavenderSiparis=siparisVerisi;
+function ozet(){
+var adet=0,tutar=0,tur={};
+Object.keys(liste).forEach(function(id){var u=idMap[id];adet+=liste[id];tutar+=liste[id]*u.fiyat;tur[u.bolum.tur]=1;if(u.bolum.id==='cay')tur.cay=1;});
+return {adet:adet,tutar:tutar,tur:tur};
+}
+var ROZET='<span class="u-rozet">Çok tercih edilen</span>';
+function artiEtiket(u){return esc(u.ad)+', '+u.fiyat+' lira: listeme ekle';}
+function adetHtml(u,n){
+if(u.eklenmez) return '';
+return '<div class="adet">'+eksiHtml(u)+
+'<span class="say">'+n+'</span>'+
+'<button type="button" class="arti" aria-label="'+artiEtiket(u)+'">+</button></div>';
+}
+function gorsel(u){
+if(u.foto) return '<img class="u-g" src="'+esc(u.foto)+'" alt="" loading="lazy">';
+if(u.ciz) return '<span class="u-g"><svg viewBox="0 0 120 90" aria-hidden="true"'+(u.renk?' style="--ic:'+esc(u.renk)+'"':'')+'><use href="#c-'+u.ciz+'"/></svg></span>';
+return '<span class="tas '+(TAS_RENK[u.bolum.tur]||'')+'">'+ikon(u.bolum.ikon)+'</span>';
+}
+var CIZIM_NOT='<p class="c-not">Çizimler temsilidir, fotoğraf değildir.</p>';
+function eksiHtml(u){return '<button type="button" class="eksi" aria-label="'+esc(u.ad)+': bir azalt">−</button>';}
+function satir(u,k,bicim){
+var n=liste[u.id]||0, buyuk=bicim==='buyuk'||bicim==='yarim', alt=u.ac&&!bicim&&!u.eklenmez, fiyat='<span class="u-fiyat">'+tl(u.fiyat)+'</span>';
+return '<li class="urun '+(bicim==='on'?'on':'sat')+(buyuk?' buyuk':'')+(bicim==='yarim'?' yarim':'')+(alt?' acikli':'')+(!bicim&&yerli[u.id]?' yer':'')+(n?' var':'')+'" data-id="'+u.id+'"'+(k?' data-k="'+k+'"':'')+' data-fiyat="'+u.fiyat+'">'+
+(bicim?gorsel(u):'')+
+'<div class="u-ad"><span class="u-isim">'+esc(u.ad)+'</span>'+(buyuk?fiyat:'')+(u.rozet&&bicim!=='yarim'?ROZET:'')+(u.ac&&!bicim&&!alt?'<span class="u-ac">'+esc(u.ac)+'</span>':'')+'</div>'+
+(buyuk?eksiHtml(u)+'<button type="button" class="arti" aria-label="'+artiEtiket(u)+'">+</button><span class="say">'+n+'</span>':fiyat+adetHtml(u,n))+
+(alt?'<span class="u-ac">'+esc(u.ac)+'</span>':'')+'</li>';
+}
+var yerli={}, yerGen=0;
+function yerAyir(){
+if(elTum.hidden||yerGen===window.innerWidth) return;
+yerGen=window.innerWidth; yerli={};
+var s=$$('.kart>.sat',elTum), h;
+s.forEach(function(li){li.classList.remove('yer','var');});
+h=s.map(function(li){return li.offsetHeight;});
+elTum.classList.add('olc');
+s.forEach(function(li,i){h[i]=li.offsetHeight>h[i];});
+elTum.classList.remove('olc');
+s.forEach(function(li,i){
+var id=li.getAttribute('data-id');
+if(h[i]){li.classList.add('yer');yerli[id]=1;}
+if(liste[id]) li.classList.add('var');
+});
+}
+function cizimli(us){return us.some(function(u){return u.ciz&&!u.foto;});}
+function oneriIc(baslik,idler,k){
+var us=coz(idler).slice(0,3);
+return '<p class="o-bas">'+esc(baslik)+'</p><ul>'+us.map(function(u){return satir(u,k,'on');}).join('')+'</ul>'+(cizimli(us)?CIZIM_NOT:'');
+}
+function oneriKart(baslik,idler,k){return '<aside class="oneri koyu" aria-label="Tatlı önerisi">'+oneriIc(baslik,idler,k)+'</aside>';}
+function caySerit(){
+var u=idMap['demleme-cay'];
+return '<span>Masaya çay<br>tek dokunuşla</span>'+[2,4,6].map(function(n){
+return '<button type="button" data-cay="'+n+'"'+(n===4?' class="ana"':'')+' aria-label="Masaya '+n+' Demleme Çay ekle, '+(n*u.fiyat)+' lira">'+n+' çay</button>';}).join('');
+}
+var elTum=$('#tum'), elGor=$('#gorunum'), elSerit=$('#serit'), elYap=$('#yapiskan'), elAra=$('#ara'), elAcilis=$('#acilis'), elMarka=$('#marka'), elFikir=$('#fikirler');
+$$('#tum .urun, #hizli .urun').forEach(function(li){
+var u=idMap[li.getAttribute('data-id')], n=liste[u.id]||0, a=$('.arti',li);
+if(u.foto){
+var g=$('.tk-g',li), im='<img src="'+esc(u.foto)+'" alt="" loading="lazy">';
+if(g) g.insertAdjacentHTML('afterbegin',im); else if(!li.classList.contains('buyuk')){li.classList.add('resimli');li.insertAdjacentHTML('afterbegin',im);}
+}
+if(a){
+if(li.classList.contains('buyuk')){a.setAttribute('aria-label',artiEtiket(u));$('.say',li).textContent=n;}
+else a.outerHTML=adetHtml(u,n);
+}
+if(n) li.classList.add('var');
+});
+Object.keys(ARA_ONERI).forEach(function(id){
+$('#b-'+id).nextElementSibling.innerHTML=oneriIc(ARA_ONERI[id][0],ARA_ONERI[id][1],'o');
+});
+if(!SETLER_ACIK) elFikir.hidden=true;
+var ANA_SERIT=elSerit.innerHTML;
+var seritHedef=[];
+function yapYuk(){return elYap.offsetHeight;}
+function kenar(){
+var a=elSerit.getBoundingClientRect(), sf=0, ef=0;
+$$('.cip',elSerit).forEach(function(c){
+var r=c.getBoundingClientRect();
+if(r.left<a.left-.5&&r.right>a.left) sf=Math.min(24,r.right-a.left);
+if(r.right>a.right+.5&&r.left<a.right) ef=Math.min(24,a.right-r.left);
+});
+elSerit.style.setProperty('--sf',sf+'px');
+elSerit.style.setProperty('--ef',ef+'px');
+}
+elSerit.addEventListener('scroll',kenar,{passive:true});
+window.addEventListener('resize',function(){kenar();yerAyir();});
+function anaSerit(){
+elSerit.innerHTML=ANA_SERIT;
+seritHedef=bolumler.map(function(b){return 'b-'+b.id;});
+elSerit.scrollLeft=0; kenar();
+}
+function gorunumSerit(gruplar){
+elSerit.innerHTML='<button type="button" class="cip geri" data-geri="1">‹ Geri</button>'+
+gruplar.map(function(x,i){return '<button type="button" class="cip" data-hedef="g-'+i+'">'+esc(x.kisa||x.ad)+'</button>';}).join('');
+seritHedef=gruplar.map(function(x,i){return 'g-'+i;});
+elSerit.scrollLeft=0; kenar();
+}
+function aktifCip(id){
+var eski=$('.cip.aktif',elSerit), yeni=$('.cip[data-hedef="'+id+'"]',elSerit);
+if(eski===yeni) return;
+if(eski){eski.classList.remove('aktif');eski.removeAttribute('aria-current');}
+if(yeni){
+yeni.classList.add('aktif'); yeni.setAttribute('aria-current','true');
+elSerit.scrollTo({left:yeni.offsetLeft-elSerit.offsetLeft-(elSerit.clientWidth-yeni.offsetWidth)/2,behavior:'auto'});
+}
+kenar();
+}
+var bekle=false;
+function izle(){
+bekle=false;
+if(!seritHedef.length) return;
+var sinir=yapYuk()+24, son='';
+for(var i=0;i<seritHedef.length;i++){
+var el=document.getElementById(seritHedef[i]);
+if(el&&el.getBoundingClientRect().top<=sinir) son=seritHedef[i]; else break;
+}
+if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4) son=seritHedef[seritHedef.length-1];
+aktifCip(son);
+}
+window.addEventListener('scroll',function(){if(!bekle){bekle=true;requestAnimationFrame(izle);}},{passive:true});
+function git(id){
+var el=document.getElementById(id);
+if(!el) return;
+el.scrollIntoView({block:'start',behavior:'auto'});
+aktifCip(id); gecis();
+}
+var mod='tum', yigin=[], donus=0;
+try{history.scrollRestoration='manual';}catch(e){}
+function it(ad){yigin.push(ad);try{history.pushState({n:yigin.length},'');}catch(e){}}
+function geri(ad){
+if(yigin[yigin.length-1]===ad){
+try{history.back();return;}catch(e){yigin.pop();}
+}
+kapatIc(ad);
+}
+var sonra=null;
+function hepsiniKapat(fn){
+if(!yigin.length){fn();return;}
+sonra=fn;
+try{history.back();}catch(e){sonra=null;while(yigin.length) kapatIc(yigin.pop());fn();}
+}
+window.addEventListener('popstate',function(){
+var ad=yigin.pop(); if(ad) kapatIc(ad);
+if(!sonra) return;
+if(yigin.length){try{history.back();return;}catch(e){while(yigin.length) kapatIc(yigin.pop());}}
+var f=sonra; sonra=null; f();
+});
+function kapatIc(ad){ if(ad==='sayfa') sayfaKapatIc(); else if(ad==='rehber') pencereKapat(elRehber); else tumGoster(); }
+function araAcik(acik){
+document.body.classList.toggle('ara-acik',acik);
+if(!acik) izle();
+}
+function modYaz(m){mod=m;document.body.classList.toggle('okey',m==='okey');}
+function tumGoster(){
+gecis();
+modYaz('tum');
+elAra.value=''; $('#ara-sil').hidden=true;
+if(document.activeElement!==elAra) araAcik(false);
+elGor.hidden=true; elGor.innerHTML='';
+elMarka.hidden=false; elAcilis.hidden=false; elFikir.hidden=!SETLER_ACIK; elTum.hidden=false;
+anaSerit(); yerAyir();
+window.scrollTo(0,donus);
+izle();
+}
+function gorunumCiz(g,yeniMod){
+var gruplar=g.gruplar.filter(function(x){return x.urunler.length;});
+var h='<div class="gr-ust"><h2 id="gr-b" tabindex="-1">'+esc(g.ad)+'</h2>'+(g.alt?'<p'+(g.buyuk?' class="gizli"':'')+'>'+esc(g.alt)+'</p>':'')+(g.ek||'')+'</div>';
+if(!gruplar.length) h+='<div class="bos"><b>Bulunamadı</b>Başka bir kelime deneyin ya da bölümlerden seçin.</div>';
+gruplar.forEach(function(x,i){
+h+='<section class="grup" id="g-'+i+'"><h3 class="g-bas">'+esc(x.ad)+'</h3><ul class="'+(g.buyuk?'ayri sik':'kart')+'">'+
+x.urunler.map(function(u){return satir(u,'',g.buyuk?'buyuk':'');}).join('')+'</ul>'+(g.buyuk&&cizimli(x.urunler)?CIZIM_NOT:'')+'</section>';
+});
+h+='<button type="button" class="tum-don" data-geri="1">‹ Tüm menüye dön</button>';
+elGor.innerHTML=h;
+if(yeniMod==='okey') gecis();
+if(mod==='tum'){donus=window.scrollY;it('gorunum');}
+modYaz(yeniMod);
+if(yeniMod==='ara') araAcik(true);
+elMarka.hidden=true; elAcilis.hidden=true; elFikir.hidden=true; elTum.hidden=true; elGor.hidden=false;
+gorunumSerit(gruplar);
+window.scrollTo(0,0);
+}
+function okeyAc(){
+elAra.value=''; $('#ara-sil').hidden=true; araAcik(false);
+gorunumCiz({ad:'Okey masası',alt:'Satıra dokunun, listenize eklensin.',buyuk:true,
+ek:'<div class="cay-serit">'+caySerit()+'</div><ul class="ayri ikili">'+
+coz(OKEY_HIZLI).map(function(u){return satir(u,'','yarim');}).join('')+'</ul>',
+gruplar:OKEY.map(function(x){return {ad:x[0],urunler:coz(x[1])};})},'okey');
+$('#gr-b').focus({preventScroll:true});
+}
+function ara(q){
+var k=kat(q);
+$('#ara-sil').hidden=!q;
+if(!k){ if(mod==='ara') geri('gorunum'); return; }
+var parca=k.split(' ');
+function uyar(metin){var m=' '+metin;return parca.every(function(p){return m.indexOf(' '+p)>=0;});}
+var bulunan=urunler.filter(function(u){return uyar(u.ara);});
+var adEs=bulunan.filter(function(u){return uyar(u.adk);});
+function puan(u){return u.adk===k?0:(u.adk.indexOf(k)===0?1:2);}
+adEs.sort(function(a,b){return puan(a)-puan(b);});
+var gruplar=[];
+if(adEs.length&&parca.length>1){
+bulunan=adEs;
+}else if(adEs.length&&adEs.length<bulunan.length){
+gruplar.push({ad:'Adında geçenler',urunler:adEs});
+bulunan=bulunan.filter(function(u){return adEs.indexOf(u)<0;});
+}
+bolumler.forEach(function(b){
+var us=bulunan.filter(function(u){return u.bolum===b;});
+if(us.length) gruplar.push({ad:b.ad,kisa:b.kisa,urunler:us});
+});
+var toplam=gruplar.reduce(function(a,x){return a+x.urunler.length;},0);
+gorunumCiz({ad:'"'+q.trim()+'"',alt:toplam?toplam+' ürün bulundu':'',gruplar:gruplar},'ara');
+$('#duyuru').textContent=toplam?toplam+' ürün bulundu':'Ürün bulunamadı';
+}
+elAra.addEventListener('input',function(){ara(elAra.value);});
+elAra.addEventListener('keydown',function(e){if(e.key==='Enter') elAra.blur();});
+elAra.addEventListener('focus',function(){araAcik(true);});
+elAra.addEventListener('blur',function(){setTimeout(function(){if(document.activeElement!==elAra&&!elAra.value) araAcik(false);},250);});
+$('#ara-sil').addEventListener('click',function(){elAra.value='';ara('');elAra.focus({preventScroll:true});});
+$('#ara-ac').addEventListener('click',function(){araAcik(true);elAra.focus({preventScroll:true});});
+$('#ara-kapat').addEventListener('click',function(){
+if(mod==='ara') geri('gorunum');
+else{elAra.value='';$('#ara-sil').hidden=true;araAcik(false);}
+});
+function ayarla(id,n,sessiz){
+n=Math.max(0,Math.min(99,n));
+var once=liste[id]||0;
+if(n) liste[id]=n; else delete liste[id];
+kaydet();
+$$('.urun[data-id="'+id+'"]').forEach(function(li){
+li.classList.toggle('var',n>0);
+var s=$('.say',li); if(s) s.textContent=n;
+});
+if(!sessiz){cubukCiz(n>once); if(!elSayfa.hidden) sayfaGuncelle(id);}
+if(durtTur==='liste'||(durtTur==='oneri'&&(ozet().tur.tatli||!ozet().adet))) durtGizle();
+}
+var yedek=null;
+function temizle(){
+yedek=yedek||{};
+Object.keys(liste).forEach(function(id){yedek[id]=(yedek[id]||0)+liste[id];ayarla(id,0,true);});
+durtSayac={}; durtKapali=false;
+cubukCiz(false);
+$('#duyuru').textContent='Liste temizlendi. Geri alabilirsiniz: Geri al düğmesi.';
+temizGoster();
+}
+function geriGetir(){
+var y=yedek; yedek=null;
+if(!y) return;
+Object.keys(y).forEach(function(id){ayarla(id,(liste[id]||0)+y[id],true);});
+cubukCiz(true);
+if(!elSayfa.hidden) sayfaCiz();
+$('#duyuru').textContent='Liste geri alındı. '+duyuruMetni();
+}
+function topluEkle(kalemler,mesaj){
+var eklenen=kalemler.map(function(k){var o=liste[k[0]]||0;ayarla(k[0],o+k[1],true);return [k[0],(liste[k[0]]||0)-o];});
+cubukCiz(true); gecis(350);
+$('#duyuru').textContent=mesaj+' eklendi. '+duyuruMetni();
+gerialGoster(mesaj+' eklendi',function(){eklenen.forEach(function(k){ayarla(k[0],(liste[k[0]]||0)-k[1],true);});cubukCiz(false);},6000);
+}
+var sonTik=null, kilitTik=null;
+document.addEventListener('click',function(e){
+if(!e.detail) return;
+var n=Date.now();
+if(kilitTik&&n<kilitTik.son&&Math.abs(e.clientX-kilitTik.x)<12&&Math.abs(e.clientY-kilitTik.y)<12){e.stopPropagation();e.preventDefault();return;}
+sonTik={x:e.clientX,y:e.clientY,t:n};
+},true);
+function gecis(ms){ if(sonTik&&Date.now()-sonTik.t<400){kilitTik=sonTik;kilitTik.son=sonTik.t+(ms||600);} }
+document.addEventListener('click',function(e){
+var t=e.target, d, li, id;
+if((d=t.closest('.eksi'))){
+li=d.closest('[data-id]'); if(!li) return;
+id=li.getAttribute('data-id');
+ayarla(id,(liste[id]||0)-1);
+if(!liste[id]&&document.activeElement===d&&(d=$('.arti',li))) d.focus({preventScroll:true});
+return;
+}
+if((d=t.closest('.arti,.buyuk'))){
+li=d.closest('[data-id]'); if(!li) return;
+id=li.getAttribute('data-id');
+ayarla(id,(liste[id]||0)+1);
+if(elSayfa.hidden&&li.getAttribute('data-k')!=='o') durtBak(idMap[id]);
+return;
+}
+if((d=t.closest('[data-cay]'))){var n=+d.getAttribute('data-cay');topluEkle([['demleme-cay',n]],n+' Demleme Çay');return;}
+if((d=t.closest('[data-set]'))){var s=SETLER[+d.getAttribute('data-set')];topluEkle(s.kalem,s.ad);return;}
+if((d=t.closest('[data-hedef]'))){e.preventDefault();git(d.getAttribute('data-hedef'));return;}
+if((d=t.closest('[data-geri]'))){geri('gorunum');return;}
+if((d=t.closest('#okey-ac'))){e.preventDefault();okeyAc();return;}
+if((d=t.closest('a[href^="#b-"]'))){e.preventDefault();git(d.getAttribute('href').slice(1));return;}
+});
+var elCubuk=$('#cubuk'), elAltbar=$('#altbar'), elMenuAc=$('#menu-ac'), elBasa=$('#basa');
+function duyuruMetni(){var o=ozet();return o.adet?'Siparişim: '+o.adet+' ürün, toplam '+o.tutar+' lira':'Siparişim listesi boş';}
+function cubukCiz(zipla){
+var o=ozet();
+elCubuk.classList.toggle('bosta',!o.adet);
+$('#c-adet').textContent=o.adet;
+$('#c-alt').textContent=o.adet?'Garsona göster':'Listeniz boş';
+$('#c-tutar').textContent=tl(o.tutar);
+$('#c-tutar').hidden=!o.adet;
+elCubuk.setAttribute('aria-label',o.adet?'Siparişim: '+o.adet+' ürün, toplam '+o.tutar+' lira. Listeyi aç.':'Siparişim: liste boş. Listeyi aç.');
+if(zipla!==null) $('#duyuru').textContent=duyuruMetni();
+if(zipla){elCubuk.classList.remove('zipla');void elCubuk.offsetWidth;elCubuk.classList.add('zipla');}
+}
+elCubuk.addEventListener('click',sayfaAc);
+var elBilgi=$('#bilgi'), elDurt=$('#durt'), elUyari=$('#uyari'), durtSayac={}, durtZaman=0, durtAc=0, durtSon=0, uyariZaman=0, susZaman=0, durtKapali=false, durtTur='', durtY=0, gerial=null, uyariBek='';
+function mesajDurum(){
+clearTimeout(susZaman);
+if(!elDurt.hidden||!elUyari.hidden){elBilgi.hidden=false;elBilgi.classList.remove('sus');return;}
+if(elBilgi.hidden) return;
+elBilgi.classList.add('sus');
+susZaman=setTimeout(function(){elBilgi.hidden=true;},1500);
+}
+function altTik(){return sonTik&&Date.now()-sonTik.t<400&&sonTik.y>window.innerHeight-elAltbar.offsetHeight-56;}
+function durtGizle(){
+if(elDurt.hidden) return;
+elDurt.hidden=true;clearTimeout(durtZaman);clearTimeout(durtAc);gerial=null;durtTur='';durtSon=Date.now();mesajDurum();
+if(uyariBek){var m=uyariBek;uyariBek='';uyar(m);}
+}
+function durtKapat(){ if(durtTur==='temiz') yedek=null; durtGizle(); }
+function uyar(metin){
+durtGizle();
+$('span',elUyari).textContent=metin; elUyari.hidden=false; mesajDurum();
+clearTimeout(uyariZaman); uyariZaman=setTimeout(uyariGizle,12000);
+}
+function uyariGizle(){ if(elUyari.hidden) return; elUyari.hidden=true;clearTimeout(uyariZaman);durtSon=Date.now();mesajDurum();temizGoster(); }
+$('button',elUyari).addEventListener('click',function(){gecis();uyariGizle();});
+function seritGoster(tur,html,sure){
+var al=tur==='gerial'||tur==='temiz', bek, dg;
+if(durtTur==='temiz'&&tur!=='temiz') return false;
+if(!elUyari.hidden){
+if(!al) return false;
+uyariBek=$('span',elUyari).textContent; elUyari.hidden=true; clearTimeout(uyariZaman); durtSon=Date.now();
+}
+bek=altTik()?1500:Math.max(0,(elDurt.hidden?durtSon:Date.now())+1500-Date.now());
+elDurt.innerHTML=html; elDurt.hidden=false; durtTur=tur; durtY=window.scrollY; gerial=null; mesajDurum();
+clearTimeout(durtZaman); clearTimeout(durtAc);
+if(bek){
+dg=$$('button',elDurt); dg.forEach(function(b){b.disabled=true;});
+durtAc=setTimeout(function(){dg.forEach(function(b){b.disabled=false;});},bek);
+}
+durtZaman=setTimeout(durtKapat,sure+bek);
+return true;
+}
+var KAPAT='<button type="button" class="d-kapat" aria-label="Kapat">✕</button>';
+function gerialGoster(metin,geriAl,sure,tur){
+if(seritGoster(tur||'gerial','<p class="d-metin">'+esc(metin)+'</p><button type="button" class="d-ekle" data-gerial="1">Geri al</button>'+KAPAT,sure)) gerial=geriAl;
+}
+function temizGoster(){ if(yedek&&!acik) gerialGoster('Liste temizlendi',geriGetir,12000,'temiz'); }
+window.addEventListener('scroll',function(){if(durtTur==='liste'&&Math.abs(window.scrollY-durtY)>400) durtGizle();},{passive:true});
+function durtBak(u){
+var o=ozet();
+if(o.tur.tatli||durtKapali||!elSayfa.hidden||durtTur==='gerial'||altTik()) return;
+var t=u.bolum.tur, sicak=(t==='sicak'||t==='sogukkahve');
+if(!sicak&&t!=='yemek') return;
+var anahtar=sicak?'sicak':'yemek';
+if(durtSayac[anahtar]) return;
+var aday=idMap.magnolia, soru=sicak?'Yanına tatlı?':'Üstüne tatlı?';
+if(seritGoster('oneri','<button type="button" class="d-metin" data-tatli="1"><small>'+soru+'</small><b>'+esc(aday.ad)+'<span>'+tl(aday.fiyat)+'</span></b></button>'+
+'<button type="button" class="d-ekle art" data-ekle="'+aday.id+'" aria-label="'+artiEtiket(aday)+'">+</button>'+
+'<button type="button" class="d-kapat" aria-label="Öneriyi kapat">✕</button>',9000)) durtSayac[anahtar]=1;
+}
+function listeBildir(gosterildi){
+var o=ozet(), m=gosterildi?'Liste gösterildi.':'Önceki listeniz duruyor: '+o.adet+' ürün.';
+if(!o.adet) return;
+if(seritGoster('liste','<p class="d-metin">'+m+'</p><button type="button" class="d-ekle" data-yeni="1" aria-label="Yeni liste: bu listeyi temizle">Yeni liste</button>'+KAPAT,12000))
+$('#duyuru').textContent=m+' Temizlemek için Yeni liste düğmesi; temizlenen liste geri alınabilir.';
+}
+elDurt.addEventListener('click',function(e){
+var b=e.target.closest('button'), id, f;
+if(!b) return;
+gecis();
+if(b.classList.contains('d-kapat')){ if(durtTur==='oneri') durtKapali=true; durtKapat(); return;}
+if(b.hasAttribute('data-gerial')){f=gerial;durtGizle();if(f)f();return;}
+if(b.hasAttribute('data-yeni')){temizle();return;}
+durtGizle();
+if((id=b.getAttribute('data-ekle'))){ayarla(id,(liste[id]||0)+1);return;}
+if(mod!=='tum') geri('gorunum');
+setTimeout(function(){git('b-tatli');},60);
+});
+var elSayfa=$('#sayfa'), elPerde=$('#perde'), elRehber=$('#rehber'), acik=null, oncekiOdak=null, eminZaman=0;
+function sFiyat(u,n){return n?tl(n*u.fiyat)+(n>1?'<small>'+n+' × '+tl(u.fiyat)+'</small>':''):'<small>Çıkarıldı</small>';}
+function sSatir(id){
+var u=idMap[id], n=liste[id]||0;
+return '<li class="urun sat'+(n?' var':' sifir')+'" data-id="'+id+'">'+
+'<span class="g-adet" aria-hidden="true">'+n+'</span>'+
+'<div class="u-ad"><span class="u-isim">'+esc(u.ad)+'</span></div>'+
+'<div class="u-fiyat">'+sFiyat(u,n)+'</div>'+
+'<div class="adet">'+eksiHtml(u)+'<span class="say">'+n+'</span><button type="button" class="arti" aria-label="'+esc(u.ad)+': bir artır">+</button></div></li>';
+}
+function sToplam(){
+var veri=siparisVerisi();
+$('#s-adet').textContent=veri.adet+' ürün';
+$('#s-tutar').textContent=tl(veri.toplam);
+$('#s-temizle').disabled=!veri.adet; $('#s-goster').disabled=!veri.adet;
+if(!veri.adet&&elSayfa.classList.contains('goster')) gosterMod(false);
+}
+function sayfaCiz(){
+var o=ozet(), ids=Object.keys(liste);
+$('#s-liste').innerHTML=ids.map(sSatir).join('');
+$('#s-liste').hidden=!ids.length;
+$('#s-bos').hidden=!!ids.length;
+$('#s-temizle').hidden=!ids.length;
+$('#s-goster').hidden=!ids.length;
+var oneri='';
+if(ids.length&&!o.tur.tatli){
+var yemek=o.tur.yemek, sicak=o.tur.sicak||o.tur.sogukkahve;
+oneri=oneriKart(yemek?'Yemeğin üstüne tatlı?':(o.tur.cay?'Çayın yanına tatlı?':(sicak?'Kahvenin yanına tatlı?':'Yanına tatlı?')),
+yemek?TATLI.yemek:(o.tur.cay?TATLI.cay:(sicak?TATLI.kahve:TATLI.genel)),'s');
+}
+$('#s-oneri').innerHTML=oneri;
+$('#s-geri').hidden=!yedek;
+sToplam();
+}
+function sayfaGuncelle(id){
+var li=$('#s-liste [data-id="'+id+'"]'), u=idMap[id], n=liste[id]||0;
+if(li){
+li.classList.toggle('sifir',!n);
+$('.u-fiyat',li).innerHTML=sFiyat(u,n); $('.g-adet',li).textContent=n;
+if(!n&&li.contains(document.activeElement)&&document.activeElement.classList.contains('eksi')) $('.arti',li).focus({preventScroll:true});
+}else if(n){
+var govde=$('.s-govde',elSayfa), cipa=$('#s-oneri [data-id="'+id+'"]'), y=cipa?cipa.getBoundingClientRect().top:0;
+$('#s-liste').insertAdjacentHTML('beforeend',sSatir(id));
+$('#s-liste').hidden=false; $('#s-bos').hidden=true;
+if(cipa) govde.scrollTop+=cipa.getBoundingClientRect().top-y;
+}
+sToplam();
+}
+function gosterMod(acik){
+elSayfa.classList.toggle('goster',acik);
+$('#s-goster').textContent=acik?'Düzenle':'Garsona göster';
+$('#s-baslik').textContent=acik?'Siparişimiz':'Siparişim';
+if(acik) $('.s-govde',elSayfa).scrollTop=0;
+}
+function arkaPlan(etkisiz){
+$('#ana').inert=etkisiz; elAltbar.inert=etkisiz;
+document.body.style.overflow=etkisiz?'hidden':'';
+}
+function pencereAc(el,ad,baslik){
+if(acik) return;
+oncekiOdak=document.activeElement;
+gecis();
+elPerde.hidden=false; el.hidden=false; acik=el;
+arkaPlan(true);
+it(ad);
+baslik.focus({preventScroll:true});
+}
+function pencereKapat(el){
+gecis();
+elPerde.hidden=true; el.hidden=true; acik=null;
+arkaPlan(false);
+if(oncekiOdak&&oncekiOdak.focus&&document.contains(oncekiOdak)&&!oncekiOdak.hidden) oncekiOdak.focus({preventScroll:true});
+}
+function sayfaAc(){
+if(acik) return;
+durtGizle();
+gosterMod(false);
+elSayfa.style.height='';
+sayfaCiz();
+pencereAc(elSayfa,'sayfa',$('#s-baslik'));
+elSayfa.style.height=elSayfa.getBoundingClientRect().height+'px';
+}
+function sayfaKapatIc(){
+var g=elSayfa.classList.contains('goster');
+pencereKapat(elSayfa); eminSifirla();
+if(yedek) temizGoster(); else if(g) listeBildir(true);
+}
+function rehberAc(){
+if(acik) return;
+var simdi=mod==='tum'?$('.cip.aktif',elSerit):null, hedef=simdi?simdi.getAttribute('data-hedef'):'';
+$$('[data-r]',elRehber).forEach(function(b){
+var s=b.getAttribute('data-r')===hedef;
+b.classList.toggle('simdi',s);
+if(s) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current');
+});
+pencereAc(elRehber,'rehber',$('#r-baslik'));
+}
+elMenuAc.addEventListener('click',rehberAc);
+$('#r-kapat').addEventListener('click',function(){geri('rehber');});
+elRehber.addEventListener('click',function(e){
+var d=e.target.closest('[data-r]'); if(!d) return;
+var r=d.getAttribute('data-r');
+hepsiniKapat(function(){
+if(r==='bas'){window.scrollTo(0,0);aktifCip('');$('#ust h1').focus({preventScroll:true});}
+else if(r==='okey') okeyAc();
+else {git(r);$('#'+r+' h2').focus({preventScroll:true});}
+});
+});
+elBasa.addEventListener('click',function(e){
+e.preventDefault();
+hepsiniKapat(function(){window.scrollTo(0,0);aktifCip('');});
+});
+function eminSifirla(){clearTimeout(eminZaman);var b=$('#s-temizle');b.classList.remove('emin');b.textContent='Listeyi temizle';}
+$('#s-kapat').addEventListener('click',function(){geri('sayfa');});
+elPerde.addEventListener('click',function(){geri(acik===elRehber?'rehber':'sayfa');});
+document.addEventListener('keydown',function(e){
+if(!acik) return;
+if(e.key==='Escape'){geri(acik===elRehber?'rehber':'sayfa');return;}
+if(e.key==='Tab'){
+var o=$$('button:not([hidden]),a[href]',acik).filter(function(b){return b.getClientRects().length;});
+if(!o.length) return;
+var a=document.activeElement, ilk=o[0], son=o[o.length-1];
+if(e.shiftKey&&(a===ilk||!acik.contains(a)||a.tagName==='H2')){e.preventDefault();son.focus();}
+else if(!e.shiftKey&&(a===son||!acik.contains(a))){e.preventDefault();ilk.focus();}
+}
+});
+$('#s-goster').addEventListener('click',function(){gosterMod(!elSayfa.classList.contains('goster'));});
+$('#s-temizle').addEventListener('click',function(){
+var b=this;
+if(!b.classList.contains('emin')){
+b.classList.add('emin'); b.textContent='Emin misiniz? Sil'; gecis();
+eminZaman=setTimeout(eminSifirla,3500);
+return;
+}
+eminSifirla();
+temizle(); sayfaCiz();
+$('#s-baslik').focus({preventScroll:true});
+});
+$('#s-geri').addEventListener('click',function(){gecis();geriGetir();$('#s-baslik').focus({preventScroll:true});});
+if(/^https:\/\//.test(GOOGLE_YORUM_LINKI)) $$('.yorum').forEach(function(p){$('a',p).href=GOOGLE_YORUM_LINKI;p.hidden=false;});
+seritHedef=bolumler.map(function(b){return 'b-'+b.id;});
+cubukCiz(null);
+kenar(); yerAyir();
+$$('button[disabled]').forEach(function(b){b.disabled=false;});
+if(okumaHatasi){
+var yazilir=true;
+try{localStorage.setItem(ANAHTAR,'{}');}catch(e){yazilir=false;kayitUyarildi=true;}
+uyar(yazilir?'Kayıtlı liste okunamadı. Yeni liste başladı.':KAYIT_YOK);
+}else listeBildir();
+})();
+(function(){
+var d=document.getElementById('imza-ac'), k=document.getElementById('imza-kart'), m=document.getElementById('marka'), kilit=0, parmak=0;
+if(!d||!k) return;
+d.hidden=false;
+function ayar(acik){d.setAttribute('aria-expanded',acik?'true':'false');k.hidden=!acik;m.classList.toggle('ia',acik);}
+d.addEventListener('click',function(){ayar(k.hidden);});
+document.addEventListener('pointerdown',function(){parmak=Date.now();},true);
+document.addEventListener('click',function(e){
+if(Date.now()<kilit){e.stopPropagation();e.preventDefault();return;}
+if(k.hidden||k.parentNode.contains(e.target)) return;
+var h=m.offsetHeight; ayar(false);
+if(m.offsetHeight!==h) kilit=Date.now()+600;
+},true);
+k.parentNode.addEventListener('focusout',function(e){if(!k.hidden&&Date.now()-parmak>700&&e.relatedTarget&&!k.parentNode.contains(e.relatedTarget)) ayar(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!k.hidden){ayar(false);d.focus();}});
+})();
+</script>
+</body>
+</html>
